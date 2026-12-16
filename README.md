@@ -15,7 +15,7 @@ Qwen2.5-VL-3B-Instruct在Sokoban、Maze上的监督微调与Snake域外泛化分
 
 ## 最终模型
 
-完整合并权重单独存放于本私有仓库的Release `model-stage-b-v1`，不进入Git历史。访问需具备本仓库权限。Release附件为1,000,000,000字节以内的model.tar.part分卷及model-parts.json，包含全部模型资产而非仅LoRA。
+完整合并权重单独存放于本仓库的Release `model-stage-b-v1`，不进入Git历史。仓库现为公开，模型附件发布后可公开下载。Release附件为1,000,000,000字节以内的model.tar.part分卷及model-parts.json，包含全部模型资产而非仅LoRA。
 
 在GitHub CLI登录后，在本仓库根目录执行：
 
