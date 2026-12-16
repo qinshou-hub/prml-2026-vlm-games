@@ -1,0 +1,54 @@
+VALIDATION112_READY {'sokoban': 44, 'maze': 68}
+EXPORT_ASSETS_READY answer
+EXPORT_ASSETS_READY analysis
+EVALUATING=base 2026-12-16T11:36:04+08:00
+Evaluated 112 samples across 2 games
+Accuracy: 25.89% (29/112); macro game accuracy: 24.53%
+Artifacts: /root/autodl-tmp/prml-final/outputs/validation112/base/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/validation112/base
+EVALUATING=answer 2026-12-16T11:38:39+08:00
+Evaluated 112 samples across 2 games
+Accuracy: 70.54% (79/112); macro game accuracy: 68.52%
+Artifacts: /root/autodl-tmp/prml-final/outputs/validation112/answer/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/validation112/answer
+EVALUATING=analysis 2026-12-16T11:40:26+08:00
+Evaluated 112 samples across 2 games
+Accuracy: 66.96% (75/112); macro game accuracy: 66.38%
+Artifacts: /root/autodl-tmp/prml-final/outputs/validation112/analysis/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/validation112/analysis
+[
+  {
+    "model": "base",
+    "samples": 112,
+    "correct": 29,
+    "accuracy": 0.25892857142857145,
+    "empty_answers": 0,
+    "empty_rate": 0.0,
+    "answer_extracted": 111,
+    "answer_extraction_rate": 0.9910714285714286,
+    "truncated": 1
+  },
+  {
+    "model": "answer",
+    "samples": 112,
+    "correct": 79,
+    "accuracy": 0.7053571428571429,
+    "empty_answers": 0,
+    "empty_rate": 0.0,
+    "answer_extracted": 112,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0
+  },
+  {
+    "model": "analysis",
+    "samples": 112,
+    "correct": 75,
+    "accuracy": 0.6696428571428571,
+    "empty_answers": 0,
+    "empty_rate": 0.0,
+    "answer_extracted": 110,
+    "answer_extraction_rate": 0.9821428571428571,
+    "truncated": 1
+  }
+]
+VALIDATION112_COMPLETE

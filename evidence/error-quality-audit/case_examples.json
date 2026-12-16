@@ -1,0 +1,90 @@
+[
+  {
+    "model": "answer",
+    "game": "maze",
+    "question_id": 5,
+    "data_id": "maze_00012_05",
+    "question": "**Rules:**\n1. This is a maze mini-game.The player needs to navigate around obstacles to reach the destination and achieve victory.\n2. The red circle represents the player, the green block is the goal and the blue blocks are obstacles.\n3. The player can only move within the white blocks.\n4. The coordinates are given in the format (row, col), where row represents the vertical position and col represents the horizontal position.\n\n**Question:** Which directions are available to move now?\n\n**Options:**\nA. left\nB. right\nC. up, right\nD. down, left\nE. up, left, right\nF. up, down, right\nG. up, down, left, right",
+    "reference": "A",
+    "prediction": "C",
+    "response_start": "{\"answer\": \"C\"}",
+    "response_end": "{\"answer\": \"C\"}"
+  },
+  {
+    "model": "answer",
+    "game": "maze",
+    "question_id": 4,
+    "data_id": "maze_00012_04",
+    "question": "**Rules:**\n1. This is a maze mini-game.The player needs to navigate around obstacles to reach the destination and achieve victory.\n2. The red circle represents the player, the green block is the goal and the blue blocks are obstacles.\n3. The player can only move within the white blocks.\n4. The coordinates are given in the format (row, col), where row represents the vertical position and col represents the horizontal position.\n\n**Question:** Find the path to the finish and count the number of turns it takes to get there. You only need to provide one number.",
+    "reference": "6",
+    "prediction": "3",
+    "response_start": "{\"answer\": \"3\"}",
+    "response_end": "{\"answer\": \"3\"}"
+  },
+  {
+    "model": "answer",
+    "game": "sokoban",
+    "question_id": 1,
+    "data_id": "sokoban-data-00009-00001",
+    "question": "This is a Sokoban puzzle where cartoon person is player, green X is target, brown box with X is box to push, brown tiles are walls, and light brown areas are movable spaces.The coordinates (x, y) in this puzzle represent the matrix format.If the player makes these moves: Right → Left → Down → Up → Right, where will player end up?\n\nOptions:\n[1] (3, 1)\n[2] (3, 2)\n[3] (1, 2)\n[4] (2, 1)\n[5] (1, 3)\n[6] (2, 2)\n[7] (2, 3)\n[8] (1, 1)",
+    "reference": "6",
+    "prediction": "2",
+    "response_start": "{\"answer\": \"2\"}",
+    "response_end": "{\"answer\": \"2\"}"
+  },
+  {
+    "model": "answer",
+    "game": "sokoban",
+    "question_id": 3,
+    "data_id": "sokoban-data-00009-00003",
+    "question": "This is a Sokoban puzzle where cartoon person is player, green X is target, brown box with X is box to push, brown tiles are walls, and light brown areas are movable spaces.The coordinates (x, y) in this puzzle represent the matrix format.What is the minimum number of moves needed to solve this puzzle?\n\nOptions:\n[1] 5\n[2] 3\n[3] 7\n[4] 6\n[5] 1\n[6] 8\n[7] 2\n[8] 4",
+    "reference": "1",
+    "prediction": "2",
+    "response_start": "{\"answer\": \"2\"}",
+    "response_end": "{\"answer\": \"2\"}"
+  },
+  {
+    "model": "analysis",
+    "game": "maze",
+    "question_id": 5,
+    "data_id": "maze_00012_05",
+    "question": "**Rules:**\n1. This is a maze mini-game.The player needs to navigate around obstacles to reach the destination and achieve victory.\n2. The red circle represents the player, the green block is the goal and the blue blocks are obstacles.\n3. The player can only move within the white blocks.\n4. The coordinates are given in the format (row, col), where row represents the vertical position and col represents the horizontal position.\n\n**Question:** Which directions are available to move now?\n\n**Options:**\nA. left\nB. right\nC. up, right\nD. down, left\nE. up, left, right\nF. up, down, right\nG. up, down, left, right",
+    "reference": "A",
+    "prediction": "C",
+    "response_start": "The player is on (7, 7), and (6, 7) (7, 8) is empty. The player can move up, right. Therefore, The option is C\n{\"answer\": \"C\"}",
+    "response_end": "The player is on (7, 7), and (6, 7) (7, 8) is empty. The player can move up, right. Therefore, The option is C\n{\"answer\": \"C\"}"
+  },
+  {
+    "model": "analysis",
+    "game": "maze",
+    "question_id": 4,
+    "data_id": "maze_00012_04",
+    "question": "**Rules:**\n1. This is a maze mini-game.The player needs to navigate around obstacles to reach the destination and achieve victory.\n2. The red circle represents the player, the green block is the goal and the blue blocks are obstacles.\n3. The player can only move within the white blocks.\n4. The coordinates are given in the format (row, col), where row represents the vertical position and col represents the horizontal position.\n\n**Question:** Find the path to the finish and count the number of turns it takes to get there. You only need to provide one number.",
+    "reference": "6",
+    "prediction": null,
+    "response_start": "First,Let?s figure out the path to the goal step by step.\nStep 1. Go down, from (7, 7) to (8, 7). \nStep 2. Go left, from (8, 7) to (8, 6). \nStep 3. Go left, from (8, 6) to (8, 5). \nStep 4. Go left, from (8, 5) to (8, 4). \nStep 5. Go left, from (8, 4) to (8, 3). \nStep 6. Go down, from (8, 3) to (9, 3). \nStep 7. Go down, from (9, 3) to (10, 3). \nStep 8. Go right, from (10, 3) to (10, 4). \nStep 9. Go right, from (10, 4) to (10, 5). \nStep 10. Go right, from (10, 5) to (10, 6). \nStep 11. Go right, from (10, 6) to (10, 7). \nStep 12. Go up, from (10, 7) to (9, 7). \nStep 13. Go up, from (9, 7) to (8, 7). \nStep 14. Go left, from (8, 7) to (8, 6). \nStep 15. Go left, from (8, 6) to (8, 5). \nStep 16. Go left, from (8, 5) to (8, 4). \nStep 17. Go left, from (8, 4) to (8, 3). \nStep 18. Go down, from (8, 3) to (9, 3). \nStep 19. Go down, from (9, 3) to (10, 3). \nStep 20. Go right, from (10, 3) to (10, 4). \nStep 21. Go right, from (10, 4) to (10, 5). \nStep 22. Go right, from (10, 5) to (10, 6). \nStep 23. Go right, from (10, 6) to (10, 7). \nStep 24. Go up, from (10, 7) to (9, 7). \nStep 25. Go up, from (9, 7) to (8, 7). \nStep 26. Go left, from (8, 7) to (8, 6). \nStep 27. Go left, from (8, 6) to (8, 5). \nStep 28. Go left, from (8, 5) to (8, 4). \nStep 29. Go left, from (8, 4) to (8, 3). \nStep 30. Go d",
+    "response_end": "from (10, 6) to (10, 7). \nStep 96. Go up, from (10, 7) to (9, 7). \nStep 97. Go up, from (9, 7) to (8, 7). \nStep 98. Go left, from (8, 7) to (8, 6). \nStep 99. Go left, from (8, 6) to (8, 5). \nStep 100. Go left, from (8, 5) to (8, 4). \nStep 101. Go left, from (8, 4) to (8, 3). \nStep 102. Go down, from (8, 3) to (9, 3). \nStep 103. Go down, from (9, 3) to (10, 3). \nStep 104. Go right, from (10, 3) to (10, 4). \nStep 105. Go right, from (10, 4) to (10, 5). \nStep 106. Go right, from (10, 5) to (10, 6)."
+  },
+  {
+    "model": "analysis",
+    "game": "sokoban",
+    "question_id": 1,
+    "data_id": "sokoban-data-00009-00001",
+    "question": "This is a Sokoban puzzle where cartoon person is player, green X is target, brown box with X is box to push, brown tiles are walls, and light brown areas are movable spaces.The coordinates (x, y) in this puzzle represent the matrix format.If the player makes these moves: Right → Left → Down → Up → Right, where will player end up?\n\nOptions:\n[1] (3, 1)\n[2] (3, 2)\n[3] (1, 2)\n[4] (2, 1)\n[5] (1, 3)\n[6] (2, 2)\n[7] (2, 3)\n[8] (1, 1)",
+    "reference": "6",
+    "prediction": "2",
+    "response_start": "- Player position: (3, 1)\n- Boxes positions: (2, 3)\n- Target positions: (3, 3)\nMove sequence analysis:\nInitial position: (3, 1)\nMove 1 - Right: Player moves from (3, 1) to (3, 2)\nMove 2 - Left: Player moves from (3, 2) to (3, 1)\nMove 3 - Down: Player moves from (3, 1) to (4, 1)\nMove 4 - Up: Player moves from (4, 1) to (3, 1)\nMove 5 - Right: Player moves from (3, 1) to (3, 2)\n\nFinal position: (3, 2)\n\nSo the answer is (3, 2). The option number is 2.\n{\"answer\": \"2\"}",
+    "response_end": "- Player position: (3, 1)\n- Boxes positions: (2, 3)\n- Target positions: (3, 3)\nMove sequence analysis:\nInitial position: (3, 1)\nMove 1 - Right: Player moves from (3, 1) to (3, 2)\nMove 2 - Left: Player moves from (3, 2) to (3, 1)\nMove 3 - Down: Player moves from (3, 1) to (4, 1)\nMove 4 - Up: Player moves from (4, 1) to (3, 1)\nMove 5 - Right: Player moves from (3, 1) to (3, 2)\n\nFinal position: (3, 2)\n\nSo the answer is (3, 2). The option number is 2.\n{\"answer\": \"2\"}"
+  },
+  {
+    "model": "analysis",
+    "game": "sokoban",
+    "question_id": 3,
+    "data_id": "sokoban-data-00009-00003",
+    "question": "This is a Sokoban puzzle where cartoon person is player, green X is target, brown box with X is box to push, brown tiles are walls, and light brown areas are movable spaces.The coordinates (x, y) in this puzzle represent the matrix format.What is the minimum number of moves needed to solve this puzzle?\n\nOptions:\n[1] 5\n[2] 3\n[3] 7\n[4] 6\n[5] 1\n[6] 8\n[7] 2\n[8] 4",
+    "reference": "1",
+    "prediction": "3",
+    "response_start": "- Player position: (3, 1)\n- Boxes positions: (2, 3)\n- Target positions: (3, 3)\nSolution analysis:Step by step solution:\nPlayer moves from (3, 1) to (2, 1)\nPlayer moves from (2, 1) to (2, 2)\nPlayer moves from (2, 2) to (2, 3)\nPlayer moves from (2, 3) to (3, 3)\nPlayer moves from (3, 3) to ( 3,2) (box moves from (2, 3) to (3, 2))\nPlayer moves from (3, 2) to (3, 1)\nPlayer moves from (3, 1) to ( 2,1) (box moves from (3, 2) to (2, 1))\n\nTotal player moves: 7\n\nSo the answer is 7. The option number is 3.\n{\"answer\": \"3\"}",
+    "response_end": "n: (3, 1)\n- Boxes positions: (2, 3)\n- Target positions: (3, 3)\nSolution analysis:Step by step solution:\nPlayer moves from (3, 1) to (2, 1)\nPlayer moves from (2, 1) to (2, 2)\nPlayer moves from (2, 2) to (2, 3)\nPlayer moves from (2, 3) to (3, 3)\nPlayer moves from (3, 3) to ( 3,2) (box moves from (2, 3) to (3, 2))\nPlayer moves from (3, 2) to (3, 1)\nPlayer moves from (3, 1) to ( 2,1) (box moves from (3, 2) to (2, 1))\n\nTotal player moves: 7\n\nSo the answer is 7. The option number is 3.\n{\"answer\": \"3\"}"
+  }
+]

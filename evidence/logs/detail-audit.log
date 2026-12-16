@@ -1,0 +1,188 @@
+{
+  "additional_analysis_checks": {
+    "maze_path_summary_checked": 100,
+    "maze_turn_final_count_checked": 100,
+    "maze_turn_final_path_checked": 100,
+    "sokoban_analysis_initial_player_checked": 400
+  },
+  "analysis_check_failures": [],
+  "model_outputs": {
+    "answer": {
+      "mean_generated_tokens": 7,
+      "median_generated_tokens": 7.0,
+      "maze_outputs_with_parseable_steps": 0,
+      "maze_outputs_with_illegal_steps": 0,
+      "illegal_step_cases": []
+    },
+    "analysis": {
+      "mean_generated_tokens": 267.6,
+      "median_generated_tokens": 78.0,
+      "maze_outputs_with_parseable_steps": 20,
+      "maze_outputs_with_illegal_steps": 19,
+      "illegal_step_cases": [
+        {
+          "data_id": "maze_00012_03",
+          "invalid_moves": 1,
+          "total_parsed_moves": 12,
+          "correct": true
+        },
+        {
+          "data_id": "maze_00012_04",
+          "invalid_moves": 106,
+          "total_parsed_moves": 106,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00017_04",
+          "invalid_moves": 169,
+          "total_parsed_moves": 169,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00025_03",
+          "invalid_moves": 1,
+          "total_parsed_moves": 23,
+          "correct": true
+        },
+        {
+          "data_id": "maze_00025_04",
+          "invalid_moves": 15,
+          "total_parsed_moves": 73,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00034_03",
+          "invalid_moves": 5,
+          "total_parsed_moves": 6,
+          "correct": true
+        },
+        {
+          "data_id": "maze_00034_04",
+          "invalid_moves": 8,
+          "total_parsed_moves": 27,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00051_03",
+          "invalid_moves": 10,
+          "total_parsed_moves": 10,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00051_04",
+          "invalid_moves": 2,
+          "total_parsed_moves": 14,
+          "correct": true
+        },
+        {
+          "data_id": "maze_00054_03",
+          "invalid_moves": 2,
+          "total_parsed_moves": 19,
+          "correct": true
+        },
+        {
+          "data_id": "maze_00054_04",
+          "invalid_moves": 15,
+          "total_parsed_moves": 73,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00063_03",
+          "invalid_moves": 2,
+          "total_parsed_moves": 8,
+          "correct": true
+        },
+        {
+          "data_id": "maze_00063_04",
+          "invalid_moves": 9,
+          "total_parsed_moves": 30,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00074_03",
+          "invalid_moves": 7,
+          "total_parsed_moves": 14,
+          "correct": true
+        },
+        {
+          "data_id": "maze_00074_04",
+          "invalid_moves": 26,
+          "total_parsed_moves": 36,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00093_03",
+          "invalid_moves": 10,
+          "total_parsed_moves": 19,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00093_04",
+          "invalid_moves": 21,
+          "total_parsed_moves": 36,
+          "correct": false
+        },
+        {
+          "data_id": "maze_00098_03",
+          "invalid_moves": 3,
+          "total_parsed_moves": 14,
+          "correct": true
+        },
+        {
+          "data_id": "maze_00098_04",
+          "invalid_moves": 25,
+          "total_parsed_moves": 36,
+          "correct": false
+        }
+      ]
+    }
+  },
+  "excluded_overlength_samples": [
+    {
+      "split": "train",
+      "game": "maze",
+      "data_id": "maze_00062_04"
+    },
+    {
+      "split": "train",
+      "game": "maze",
+      "data_id": "maze_00094_04"
+    },
+    {
+      "split": "train",
+      "game": "maze",
+      "data_id": "maze_00095_03"
+    },
+    {
+      "split": "train",
+      "game": "maze",
+      "data_id": "maze_00097_03"
+    },
+    {
+      "split": "train",
+      "game": "maze",
+      "data_id": "maze_00097_04"
+    },
+    {
+      "split": "validation",
+      "game": "maze",
+      "data_id": "maze_00090_03"
+    },
+    {
+      "split": "validation",
+      "game": "maze",
+      "data_id": "maze_00090_04"
+    },
+    {
+      "split": "validation",
+      "game": "maze",
+      "data_id": "maze_00099_03"
+    },
+    {
+      "split": "validation",
+      "game": "maze",
+      "data_id": "maze_00099_04"
+    }
+  ]
+}
+DETAIL_AUDIT_COMPLETE

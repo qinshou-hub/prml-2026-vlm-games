@@ -1,0 +1,11 @@
+{
+  "version": "validation-extra4-heldout-v1",
+  "purpose": "Own held-out domain validation, NOT course final test",
+  "files": {
+    "games_data_test.json": "4b66786e0a804cdea0acb6a7e3da92be8ea536ad482f3ed49f95d017276fef51",
+    "images/maze/image_00090.png": "caa7c39758aed17510574fd53c1f7005397ed595caf4cc8426c48f3410d559f4",
+    "images/maze/image_00099.png": "ed6d504cd095620f6170be6b5a5e0edfeb14af56d85767bd03dd0b8f2726fc20",
+    "states/maze/state_00090.json": "f6bc647ff8bb2531094ac1b0e2783ff54831c014cd074ee5260ab0308e30067c",
+    "states/maze/state_00099.json": "333bba73b435edb458ad97cefb1d9de033c7e5ef15b9016d3a6fba3693a165eb"
+  }
+}

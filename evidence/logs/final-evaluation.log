@@ -1,0 +1,166 @@
+MODEL_FROZEN base
+MODEL_FROZEN first-direct
+MODEL_FROZEN stage-b
+FINAL_MODELS_FROZEN
+FINAL_EVALUATING=base 2026-12-16T17:51:06+08:00
+Traceback (most recent call last):
+  File "/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/evaluate.py", line 287, in <module>
+    main()
+  File "/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/evaluate.py", line 244, in main
+    subprocess.run(
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 1201, in communicate
+    self.wait()
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+FINAL_EVALUATING=base 2026-12-17T04:33:40+08:00
+Evaluated 1507 samples across 3 games
+Accuracy: 22.89% (345/1507); macro game accuracy: 22.87%
+Artifacts: /root/autodl-tmp/prml-final/outputs/final-evaluation/base/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/final-evaluation/base
+FINAL_EVALUATING=first-direct 2026-12-17T04:54:05+08:00
+Evaluated 1507 samples across 3 games
+Accuracy: 48.44% (730/1507); macro game accuracy: 48.36%
+Artifacts: /root/autodl-tmp/prml-final/outputs/final-evaluation/first-direct/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/final-evaluation/first-direct
+FINAL_EVALUATING=stage-b 2026-12-17T04:57:06+08:00
+Evaluated 1507 samples across 3 games
+Accuracy: 53.02% (799/1507); macro game accuracy: 52.93%
+Artifacts: /root/autodl-tmp/prml-final/outputs/final-evaluation/stage-b/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/final-evaluation/stage-b
+[
+  {
+    "model": "base",
+    "group": "sokoban",
+    "n": 503,
+    "correct": 100,
+    "accuracy": 0.1988071570576541,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.9383697813121272,
+    "truncated": 29,
+    "mean_generated_tokens": 362.0
+  },
+  {
+    "model": "base",
+    "group": "maze",
+    "n": 504,
+    "correct": 176,
+    "accuracy": 0.3492063492063492,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7.0
+  },
+  {
+    "model": "base",
+    "group": "snake",
+    "n": 500,
+    "correct": 69,
+    "accuracy": 0.138,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 12.1
+  },
+  {
+    "model": "base",
+    "group": "domain_in_1007",
+    "n": 1007,
+    "correct": 276,
+    "accuracy": 0.2740814299900695,
+    "macro_game_accuracy": 0.2740067531320016
+  },
+  {
+    "model": "first-direct",
+    "group": "sokoban",
+    "n": 503,
+    "correct": 256,
+    "accuracy": 0.5089463220675944,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7
+  },
+  {
+    "model": "first-direct",
+    "group": "maze",
+    "n": 504,
+    "correct": 392,
+    "accuracy": 0.7777777777777778,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7
+  },
+  {
+    "model": "first-direct",
+    "group": "snake",
+    "n": 500,
+    "correct": 82,
+    "accuracy": 0.164,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 8.0
+  },
+  {
+    "model": "first-direct",
+    "group": "domain_in_1007",
+    "n": 1007,
+    "correct": 648,
+    "accuracy": 0.6434955312810328,
+    "macro_game_accuracy": 0.6433620499226861
+  },
+  {
+    "model": "stage-b",
+    "group": "sokoban",
+    "n": 503,
+    "correct": 330,
+    "accuracy": 0.6560636182902585,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7
+  },
+  {
+    "model": "stage-b",
+    "group": "maze",
+    "n": 504,
+    "correct": 392,
+    "accuracy": 0.7777777777777778,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7.1
+  },
+  {
+    "model": "stage-b",
+    "group": "snake",
+    "n": 500,
+    "correct": 77,
+    "accuracy": 0.154,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.998,
+    "truncated": 0,
+    "mean_generated_tokens": 7.8
+  },
+  {
+    "model": "stage-b",
+    "group": "domain_in_1007",
+    "n": 1007,
+    "correct": 722,
+    "accuracy": 0.7169811320754716,
+    "macro_game_accuracy": 0.7169206980340181
+  }
+]
+FINAL_EVALUATION_COMPLETE

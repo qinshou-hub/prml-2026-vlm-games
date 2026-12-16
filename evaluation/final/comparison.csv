@@ -1,0 +1,13 @@
+model,group,n,correct,accuracy,empty_rate,answer_extraction_rate,truncated,mean_generated_tokens,macro_game_accuracy
+base,sokoban,503,100,0.1988071570576541,0.0,0.9383697813121272,29,362.0,
+base,maze,504,176,0.3492063492063492,0.0,1.0,0,7.0,
+base,snake,500,69,0.138,0.0,1.0,0,12.1,
+base,domain_in_1007,1007,276,0.2740814299900695,,,,,0.2740067531320016
+first-direct,sokoban,503,256,0.5089463220675944,0.0,1.0,0,7,
+first-direct,maze,504,392,0.7777777777777778,0.0,1.0,0,7,
+first-direct,snake,500,82,0.164,0.0,1.0,0,8.0,
+first-direct,domain_in_1007,1007,648,0.6434955312810328,,,,,0.6433620499226861
+stage-b,sokoban,503,330,0.6560636182902585,0.0,1.0,0,7,
+stage-b,maze,504,392,0.7777777777777778,0.0,1.0,0,7.1,
+stage-b,snake,500,77,0.154,0.0,0.998,0,7.8,
+stage-b,domain_in_1007,1007,722,0.7169811320754716,,,,,0.7169206980340181

@@ -1,0 +1,10 @@
+model/
+*.safetensors
+*.pt
+*.bin
+.env
+.venv/
+env/
+__pycache__/
+*.pyc
+model.tar*

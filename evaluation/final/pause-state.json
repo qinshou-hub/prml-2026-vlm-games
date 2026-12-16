@@ -1,0 +1,40 @@
+{
+  "paused_at": "2026-12-16T17:55:43.032078+08:00",
+  "resume_script": "/root/autodl-tmp/prml-final/run-final-evaluation.sh",
+  "frozen_manifest": "/root/autodl-tmp/prml-final/outputs/final-frozen/freeze-manifest.json",
+  "completed_runs": [],
+  "files": [
+    {
+      "path": "base/.course.lock",
+      "bytes": 0
+    },
+    {
+      "path": "base/protocol.json",
+      "bytes": 2508
+    },
+    {
+      "path": "base/launcher.log",
+      "bytes": 21968
+    },
+    {
+      "path": "base/.inference.lock",
+      "bytes": 54
+    },
+    {
+      "path": "base/manifest.json",
+      "bytes": 2124
+    },
+    {
+      "path": "base/timing.jsonl",
+      "bytes": 3505
+    },
+    {
+      "path": "base/effective-sampling.json",
+      "bytes": 280
+    },
+    {
+      "path": "base/games/sokoban.jsonl",
+      "bytes": 245339
+    }
+  ]
+}

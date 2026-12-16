@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/evaluate.py", line 287, in <module>
+    main()
+  File "/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/evaluate.py", line 244, in main
+    subprocess.run(
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/autodl-tmp/prml-final/env/bin/python', '/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/evaluation/infer.py', 'infer', '--model', '/root/autodl-tmp/prml-final/outputs/pilot-analysis-lora/merged-model', '--data-dir', '/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/test_data', '--games', 'sokoban', 'maze', '--output-dir', '/root/autodl-tmp/prml-final/outputs/official-eval', '--run-name', 'merged-pilot-smoke-v2', '--temperature', '0', '--top-p', '1', '--top-k', '-1', '--presence-penalty', '0', '--repetition-penalty', '1', '--max-tokens', '4096', '--seed', '0', '--no-enable-thinking', '--tensor-parallel-size', '1', '--game-workers', '1', '--batch-size', '2', '--max-num-seqs', '2', '--max-model-len', '8192', '--gpu-memory-utilization', '0.9', '--no-analyze-after-game', '--no-auto-extract', '--limit', '2']' returned non-zero exit status 2.

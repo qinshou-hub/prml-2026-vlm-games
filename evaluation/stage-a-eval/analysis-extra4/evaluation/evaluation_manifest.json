@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "evaluation_rules_version": "2.1.0",
+  "generated_at": "2026-12-16T05:38:30.545604+00:00",
+  "git_revision": "362724de0e5f8cfc1c47a2546ab2c66521657e6e",
+  "evaluator": "/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/evaluation/scripts/evaluate_run.py",
+  "evaluator_sha256": "6fe38d2625c56cc515a537afc74e9a9e26b2fd4c7f0f55c0ab4de5ba6be9b4f5",
+  "answer_rules_sha256": "3d09c3c2786c6f33b5cf756d457ac5dfd42cdb3bc47e69924ad7f612d94541f8",
+  "answer_metadata_sha256": "730237e11410ca37d99e7604508c9c1c3f303ef1b9dec06a8a0104a9739dfa90",
+  "inputs": [
+    {
+      "path": "/root/autodl-tmp/prml-final/outputs/stage-a-eval/analysis-extra4/games/maze.jsonl",
+      "sha256": "8934b4ddbd193502a2a4ab094e5309af475ef1e6b4bfe9c35ea54ba476d0bde7",
+      "size_bytes": 33062,
+      "rows": 4
+    }
+  ],
+  "run_manifests": [
+    {
+      "path": "/root/autodl-tmp/prml-final/outputs/stage-a-eval/analysis-extra4/manifest.json",
+      "sha256": "6e27bea73774e3891e9457adc3b2feaa4c91a1b52675c584d1e6eb5f0d44a1e6",
+      "run_name": "analysis-extra4",
+      "config_fingerprint": "19284a5b74c41457",
+      "config": {
+        "model": "/root/autodl-tmp/prml-final/outputs/first-round/analysis/merged-model",
+        "data_file": "/root/autodl-tmp/prml-final/data/validation-extra4/games_data_test.json",
+        "prompt_style": "qwen-json",
+        "prompt_template_version": 3,
+        "prompt_suffix": "",
+        "enable_thinking": false,
+        "max_tokens": 4096,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": -1,
+        "presence_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "seed": 0,
+        "tensor_parallel_size": 1,
+        "data_parallel_size": 1,
+        "max_model_len": 8192,
+        "gpu_memory_utilization": 0.9,
+        "batch_size": 4,
+        "sample_per_game": null,
+        "sample_seed": 42,
+        "analyze_after_game": false,
+        "max_num_seqs": 4
+      }
+    }
+  ],
+  "expectations": {
+    "samples": 4,
+    "games": 1,
+    "samples_per_game": null
+  },
+  "record_layout": "per_game",
+  "allow_mixed_configs": false
+}

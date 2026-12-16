@@ -1,0 +1,6 @@
+{
+  "requested_boards": 1000,
+  "samples": 3993,
+  "rejected_test_states": 15,
+  "exclusion_file": "/root/autodl-tmp/prml-final/data/stage-b/excluded-states.txt"
+}

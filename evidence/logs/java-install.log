@@ -1,0 +1,364 @@
+Get:1 https://repo.huaweicloud.com/ubuntu jammy InRelease [270 kB]
+Get:2 https://repo.huaweicloud.com/ubuntu jammy-backports InRelease [127 kB]
+Get:3 https://repo.huaweicloud.com/ubuntu jammy-proposed InRelease [279 kB]
+Get:4 https://repo.huaweicloud.com/ubuntu jammy-security InRelease [129 kB]
+Get:5 https://repo.huaweicloud.com/ubuntu jammy-updates InRelease [128 kB]
+Get:6 https://repo.huaweicloud.com/ubuntu jammy/universe Sources [22.0 MB]
+Get:7 https://repo.huaweicloud.com/ubuntu jammy/restricted Sources [28.2 kB]
+Get:8 https://repo.huaweicloud.com/ubuntu jammy/multiverse Sources [361 kB]
+Get:9 https://repo.huaweicloud.com/ubuntu jammy/main Sources [1668 kB]
+Get:10 https://repo.huaweicloud.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+Get:11 https://repo.huaweicloud.com/ubuntu jammy/restricted amd64 Packages [164 kB]
+Get:12 https://repo.huaweicloud.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+Get:13 https://repo.huaweicloud.com/ubuntu jammy/main amd64 Packages [1792 kB]
+Get:14 https://repo.huaweicloud.com/ubuntu jammy-backports/universe Sources [14.0 kB]
+Get:15 https://repo.huaweicloud.com/ubuntu jammy-backports/main Sources [10.3 kB]
+Get:16 https://repo.huaweicloud.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+Get:17 https://repo.huaweicloud.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+Get:18 https://repo.huaweicloud.com/ubuntu jammy-proposed/multiverse Sources [1060 B]
+Get:19 https://repo.huaweicloud.com/ubuntu jammy-proposed/universe Sources [20.6 kB]
+Get:20 https://repo.huaweicloud.com/ubuntu jammy-proposed/restricted Sources [6841 B]
+Get:21 https://repo.huaweicloud.com/ubuntu jammy-proposed/main Sources [89.4 kB]
+Get:22 https://repo.huaweicloud.com/ubuntu jammy-proposed/restricted amd64 Packages [2355 kB]
+Get:23 https://repo.huaweicloud.com/ubuntu jammy-proposed/multiverse amd64 Packages [1188 B]
+Get:24 https://repo.huaweicloud.com/ubuntu jammy-proposed/universe amd64 Packages [61.9 kB]
+Get:25 https://repo.huaweicloud.com/ubuntu jammy-proposed/main amd64 Packages [921 kB]
+Get:26 https://repo.huaweicloud.com/ubuntu jammy-security/main Sources [495 kB]
+Get:27 https://repo.huaweicloud.com/ubuntu jammy-security/multiverse Sources [48.5 kB]
+Get:28 https://repo.huaweicloud.com/ubuntu jammy-security/restricted Sources [104 kB]
+Get:29 https://repo.huaweicloud.com/ubuntu jammy-security/universe Sources [478 kB]
+Get:30 https://repo.huaweicloud.com/ubuntu jammy-security/universe amd64 Packages [1382 kB]
+Get:31 https://repo.huaweicloud.com/ubuntu jammy-security/main amd64 Packages [4662 kB]
+Get:32 https://repo.huaweicloud.com/ubuntu jammy-security/restricted amd64 Packages [8311 kB]
+Get:33 https://repo.huaweicloud.com/ubuntu jammy-security/multiverse amd64 Packages [110 kB]
+Get:34 https://repo.huaweicloud.com/ubuntu jammy-updates/main Sources [787 kB]
+Get:35 https://repo.huaweicloud.com/ubuntu jammy-updates/universe Sources [688 kB]
+Get:36 https://repo.huaweicloud.com/ubuntu jammy-updates/multiverse Sources [56.5 kB]
+Get:37 https://repo.huaweicloud.com/ubuntu jammy-updates/restricted Sources [111 kB]
+Get:38 https://repo.huaweicloud.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+Get:39 https://repo.huaweicloud.com/ubuntu jammy-updates/main amd64 Packages [4976 kB]
+Get:40 https://repo.huaweicloud.com/ubuntu jammy-updates/universe amd64 Packages [1677 kB]
+Get:41 https://repo.huaweicloud.com/ubuntu jammy-updates/restricted amd64 Packages [8613 kB]
+Fetched 80.9 MB in 15s (5374 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates ca-certificates-java java-common libasound2 libasound2-data
+  libpcsclite1 openjdk-17-jre-headless
+Suggested packages:
+  default-jre libasound2-plugins alsa-utils pcscd openjdk-17-demo
+  openjdk-17-source libnss-mdns fonts-dejavu-extra fonts-ipafont-gothic
+  fonts-ipafont-mincho fonts-wqy-microhei | fonts-wqy-zenhei fonts-indic
+Recommended packages:
+  alsa-ucm-conf alsa-topology-conf
+The following NEW packages will be installed:
+  ca-certificates-java java-common libasound2 libasound2-data libpcsclite1
+  openjdk-17-jdk-headless openjdk-17-jre-headless
+The following packages will be upgraded:
+  ca-certificates
+1 upgraded, 7 newly installed, 0 to remove and 205 not upgraded.
+Need to get 121 MB of archives.
+After this operation, 274 MB of additional disk space will be used.
+Get:1 https://repo.huaweicloud.com/ubuntu jammy-security/main amd64 ca-certificates all 20261130ubuntu0.22.04.1 [131 kB]
+Get:2 https://repo.huaweicloud.com/ubuntu jammy/main amd64 java-common all 0.72build2 [6782 B]
+Get:3 https://repo.huaweicloud.com/ubuntu jammy-security/main amd64 libasound2-data all 1.2.6.1-1ubuntu1.4 [19.4 kB]
+Get:4 https://repo.huaweicloud.com/ubuntu jammy-security/main amd64 libasound2 amd64 1.2.6.1-1ubuntu1.4 [391 kB]
+Get:5 https://repo.huaweicloud.com/ubuntu jammy-updates/main amd64 libpcsclite1 amd64 1.9.5-3ubuntu1 [19.8 kB]
+Get:6 https://repo.huaweicloud.com/ubuntu jammy-security/universe amd64 openjdk-17-jre-headless amd64 17.0.21.1+2-1~22.04.1 [48.5 MB]
+Get:7 https://repo.huaweicloud.com/ubuntu jammy-security/main amd64 ca-certificates-java all 20190909ubuntu1.5 [13.4 kB]
+Get:8 https://repo.huaweicloud.com/ubuntu jammy-security/universe amd64 openjdk-17-jdk-headless amd64 17.0.21.1+2-1~22.04.1 [71.6 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 121 MB in 1min 12s (1675 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48259 files and directories currently installed.)
+Preparing to unpack .../0-ca-certificates_20261130ubuntu0.22.04.1_all.deb ...
+Unpacking ca-certificates (20261130ubuntu0.22.04.1) over (20240203~22.04.1) ...
+Selecting previously unselected package java-common.
+Preparing to unpack .../1-java-common_0.72build2_all.deb ...
+Unpacking java-common (0.72build2) ...
+Selecting previously unselected package libasound2-data.
+Preparing to unpack .../2-libasound2-data_1.2.6.1-1ubuntu1.4_all.deb ...
+Unpacking libasound2-data (1.2.6.1-1ubuntu1.4) ...
+Selecting previously unselected package libasound2:amd64.
+Preparing to unpack .../3-libasound2_1.2.6.1-1ubuntu1.4_amd64.deb ...
+Unpacking libasound2:amd64 (1.2.6.1-1ubuntu1.4) ...
+Selecting previously unselected package libpcsclite1:amd64.
+Preparing to unpack .../4-libpcsclite1_1.9.5-3ubuntu1_amd64.deb ...
+Unpacking libpcsclite1:amd64 (1.9.5-3ubuntu1) ...
+Selecting previously unselected package openjdk-17-jre-headless:amd64.
+Preparing to unpack .../5-openjdk-17-jre-headless_17.0.21.1+2-1~22.04.1_amd64.deb ...
+Unpacking openjdk-17-jre-headless:amd64 (17.0.21.1+2-1~22.04.1) ...
+Selecting previously unselected package ca-certificates-java.
+Preparing to unpack .../6-ca-certificates-java_20190909ubuntu1.5_all.deb ...
+Unpacking ca-certificates-java (20190909ubuntu1.5) ...
+Selecting previously unselected package openjdk-17-jdk-headless:amd64.
+Preparing to unpack .../7-openjdk-17-jdk-headless_17.0.21.1+2-1~22.04.1_amd64.deb ...
+Unpacking openjdk-17-jdk-headless:amd64 (17.0.21.1+2-1~22.04.1) ...
+Setting up java-common (0.72build2) ...
+Setting up libasound2-data (1.2.6.1-1ubuntu1.4) ...
+Setting up ca-certificates (20261130ubuntu0.22.04.1) ...
+Setting up libpcsclite1:amd64 (1.9.5-3ubuntu1) ...
+Setting up libasound2:amd64 (1.2.6.1-1ubuntu1.4) ...
+Setting up openjdk-17-jre-headless:amd64 (17.0.21.1+2-1~22.04.1) ...
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/java to provide /usr/bin/java (java) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jpackage to provide /usr/bin/jpackage (jpackage) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/keytool to provide /usr/bin/keytool (keytool) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry (rmiregistry) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in auto mode
+Setting up ca-certificates-java (20190909ubuntu1.5) ...
+head: cannot open '/etc/ssl/certs/java/cacerts' for reading: No such file or directory
+Adding debian:ACCVRAIZ1.pem
+Adding debian:AC_RAIZ_FNMT-RCM.pem
+Adding debian:AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+Adding debian:ANF_Secure_Server_Root_CA.pem
+Adding debian:Actalis_Authentication_Root_CA.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/AffirmTrust_Commercial.pem. Message:
+  /etc/ssl/certs/AffirmTrust_Commercial.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/AffirmTrust_Networking.pem. Message:
+  /etc/ssl/certs/AffirmTrust_Networking.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/AffirmTrust_Premium.pem. Message:
+  /etc/ssl/certs/AffirmTrust_Premium.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/AffirmTrust_Premium_ECC.pem. Message:
+  /etc/ssl/certs/AffirmTrust_Premium_ECC.pem (No such file or directory)
+Adding debian:Amazon_Root_CA_1.pem
+Adding debian:Amazon_Root_CA_2.pem
+Adding debian:Amazon_Root_CA_3.pem
+Adding debian:Amazon_Root_CA_4.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Atos_TrustedRoot_2011.pem. Message:
+  /etc/ssl/certs/Atos_TrustedRoot_2011.pem (No such file or directory)
+Adding debian:Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
+Adding debian:Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
+Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+Adding debian:BJCA_Global_Root_CA1.pem
+Adding debian:BJCA_Global_Root_CA2.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Baltimore_CyberTrust_Root.pem. Message:
+  /etc/ssl/certs/Baltimore_CyberTrust_Root.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Buypass_Class_2_Root_CA.pem. Message:
+  /etc/ssl/certs/Buypass_Class_2_Root_CA.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Buypass_Class_3_Root_CA.pem. Message:
+  /etc/ssl/certs/Buypass_Class_3_Root_CA.pem (No such file or directory)
+Adding debian:CA_Disig_Root_R2.pem
+Adding debian:CFCA_EV_ROOT.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/COMODO_Certification_Authority.pem. Message:
+  /etc/ssl/certs/COMODO_Certification_Authority.pem (No such file or directory)
+Adding debian:COMODO_ECC_Certification_Authority.pem
+Adding debian:COMODO_RSA_Certification_Authority.pem
+Adding debian:Certainly_Root_E1.pem
+Adding debian:Certainly_Root_R1.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Certigna.pem. Message:
+  /etc/ssl/certs/Certigna.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Certigna_Root_CA.pem. Message:
+  /etc/ssl/certs/Certigna_Root_CA.pem (No such file or directory)
+Adding debian:Certum_EC-384_CA.pem
+Adding debian:Certum_Trusted_Network_CA.pem
+Adding debian:Certum_Trusted_Network_CA_2.pem
+Adding debian:Certum_Trusted_Root_CA.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/CommScope_Public_Trust_ECC_Root-01.pem. Message:
+  /etc/ssl/certs/CommScope_Public_Trust_ECC_Root-01.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/CommScope_Public_Trust_ECC_Root-02.pem. Message:
+  /etc/ssl/certs/CommScope_Public_Trust_ECC_Root-02.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/CommScope_Public_Trust_RSA_Root-01.pem. Message:
+  /etc/ssl/certs/CommScope_Public_Trust_RSA_Root-01.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/CommScope_Public_Trust_RSA_Root-02.pem. Message:
+  /etc/ssl/certs/CommScope_Public_Trust_RSA_Root-02.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Comodo_AAA_Services_root.pem. Message:
+  /etc/ssl/certs/Comodo_AAA_Services_root.pem (No such file or directory)
+Adding debian:D-TRUST_BR_Root_CA_1_2020.pem
+Adding debian:D-TRUST_EV_Root_CA_1_2020.pem
+Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
+Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/DigiCert_Assured_ID_Root_CA.pem. Message:
+  /etc/ssl/certs/DigiCert_Assured_ID_Root_CA.pem (No such file or directory)
+Adding debian:DigiCert_Assured_ID_Root_G2.pem
+Adding debian:DigiCert_Assured_ID_Root_G3.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/DigiCert_Global_Root_CA.pem. Message:
+  /etc/ssl/certs/DigiCert_Global_Root_CA.pem (No such file or directory)
+Adding debian:DigiCert_Global_Root_G2.pem
+Adding debian:DigiCert_Global_Root_G3.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/DigiCert_High_Assurance_EV_Root_CA.pem. Message:
+  /etc/ssl/certs/DigiCert_High_Assurance_EV_Root_CA.pem (No such file or directory)
+Adding debian:DigiCert_TLS_ECC_P384_Root_G5.pem
+Adding debian:DigiCert_TLS_RSA4096_Root_G5.pem
+Adding debian:DigiCert_Trusted_Root_G4.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Entrust.net_Premium_2048_Secure_Server_CA.pem. Message:
+  /etc/ssl/certs/Entrust.net_Premium_2048_Secure_Server_CA.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Entrust_Root_Certification_Authority.pem. Message:
+  /etc/ssl/certs/Entrust_Root_Certification_Authority.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Entrust_Root_Certification_Authority_-_EC1.pem. Message:
+  /etc/ssl/certs/Entrust_Root_Certification_Authority_-_EC1.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Entrust_Root_Certification_Authority_-_G2.pem. Message:
+  /etc/ssl/certs/Entrust_Root_Certification_Authority_-_G2.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Entrust_Root_Certification_Authority_-_G4.pem. Message:
+  /etc/ssl/certs/Entrust_Root_Certification_Authority_-_G4.pem (No such file or directory)
+Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/GLOBALTRUST_2020.pem. Message:
+  /etc/ssl/certs/GLOBALTRUST_2020.pem (No such file or directory)
+Adding debian:GTS_Root_R1.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/GTS_Root_R2.pem. Message:
+  /etc/ssl/certs/GTS_Root_R2.pem (No such file or directory)
+Adding debian:GTS_Root_R3.pem
+Adding debian:GTS_Root_R4.pem
+Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
+Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/GlobalSign_Root_CA.pem. Message:
+  /etc/ssl/certs/GlobalSign_Root_CA.pem (No such file or directory)
+Adding debian:GlobalSign_Root_CA_-_R3.pem
+Adding debian:GlobalSign_Root_CA_-_R6.pem
+Adding debian:GlobalSign_Root_E46.pem
+Adding debian:GlobalSign_Root_R46.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Go_Daddy_Class_2_CA.pem. Message:
+  /etc/ssl/certs/Go_Daddy_Class_2_CA.pem (No such file or directory)
+Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
+Adding debian:HARICA_TLS_ECC_Root_CA_2021.pem
+Adding debian:HARICA_TLS_RSA_Root_CA_2021.pem
+Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+Adding debian:HiPKI_Root_CA_-_G1.pem
+Adding debian:Hongkong_Post_Root_CA_3.pem
+Adding debian:ISRG_Root_X1.pem
+Adding debian:ISRG_Root_X2.pem
+Adding debian:IdenTrust_Commercial_Root_CA_1.pem
+Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
+Adding debian:Izenpe.com.pem
+Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
+Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
+Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
+Adding debian:NAVER_Global_Root_Certification_Authority.pem
+Adding debian:NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem
+Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
+Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/QuoVadis_Root_CA_1_G3.pem. Message:
+  /etc/ssl/certs/QuoVadis_Root_CA_1_G3.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/QuoVadis_Root_CA_2.pem. Message:
+  /etc/ssl/certs/QuoVadis_Root_CA_2.pem (No such file or directory)
+Adding debian:QuoVadis_Root_CA_2_G3.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/QuoVadis_Root_CA_3.pem. Message:
+  /etc/ssl/certs/QuoVadis_Root_CA_3.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/QuoVadis_Root_CA_3_G3.pem. Message:
+  /etc/ssl/certs/QuoVadis_Root_CA_3_G3.pem (No such file or directory)
+Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
+Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
+Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
+Adding debian:SSL.com_TLS_ECC_Root_CA_2022.pem
+Adding debian:SSL.com_TLS_RSA_Root_CA_2022.pem
+Adding debian:SZAFIR_ROOT_CA2.pem
+Adding debian:Sectigo_Public_Server_Authentication_Root_E46.pem
+Adding debian:Sectigo_Public_Server_Authentication_Root_R46.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/SecureSign_RootCA11.pem. Message:
+  /etc/ssl/certs/SecureSign_RootCA11.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/SecureTrust_CA.pem. Message:
+  /etc/ssl/certs/SecureTrust_CA.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Secure_Global_CA.pem. Message:
+  /etc/ssl/certs/Secure_Global_CA.pem (No such file or directory)
+Adding debian:Security_Communication_ECC_RootCA1.pem
+Adding debian:Security_Communication_RootCA2.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Security_Communication_RootCA3.pem. Message:
+  /etc/ssl/certs/Security_Communication_RootCA3.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Security_Communication_Root_CA.pem. Message:
+  /etc/ssl/certs/Security_Communication_Root_CA.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Starfield_Class_2_CA.pem. Message:
+  /etc/ssl/certs/Starfield_Class_2_CA.pem (No such file or directory)
+Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
+Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/SwissSign_Gold_CA_-_G2.pem. Message:
+  /etc/ssl/certs/SwissSign_Gold_CA_-_G2.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/SwissSign_Silver_CA_-_G2.pem. Message:
+  /etc/ssl/certs/SwissSign_Silver_CA_-_G2.pem (No such file or directory)
+Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
+Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
+Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+Adding debian:TWCA_Global_Root_CA.pem
+Adding debian:TWCA_Root_Certification_Authority.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/TeliaSonera_Root_CA_v1.pem. Message:
+  /etc/ssl/certs/TeliaSonera_Root_CA_v1.pem (No such file or directory)
+Adding debian:Telia_Root_CA_v2.pem
+Adding debian:TrustAsia_Global_Root_CA_G3.pem
+Adding debian:TrustAsia_Global_Root_CA_G4.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Trustwave_Global_Certification_Authority.pem. Message:
+  /etc/ssl/certs/Trustwave_Global_Certification_Authority.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Trustwave_Global_ECC_P256_Certification_Authority.pem. Message:
+  /etc/ssl/certs/Trustwave_Global_ECC_P256_Certification_Authority.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/Trustwave_Global_ECC_P384_Certification_Authority.pem. Message:
+  /etc/ssl/certs/Trustwave_Global_ECC_P384_Certification_Authority.pem (No such file or directory)
+Adding debian:TunTrust_Root_CA.pem
+Adding debian:UCA_Extended_Validation_Root.pem
+Adding debian:UCA_Global_G2_Root.pem
+Adding debian:USERTrust_ECC_Certification_Authority.pem
+Adding debian:USERTrust_RSA_Certification_Authority.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/XRamp_Global_CA_Root.pem. Message:
+  /etc/ssl/certs/XRamp_Global_CA_Root.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/certSIGN_ROOT_CA.pem. Message:
+  /etc/ssl/certs/certSIGN_ROOT_CA.pem (No such file or directory)
+Adding debian:certSIGN_Root_CA_G2.pem
+Adding debian:e-Szigno_Root_CA_2017.pem
+Warning: there was a problem reading the certificate file /etc/ssl/certs/ePKI_Root_Certification_Authority.pem. Message:
+  /etc/ssl/certs/ePKI_Root_Certification_Authority.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/emSign_ECC_Root_CA_-_C3.pem. Message:
+  /etc/ssl/certs/emSign_ECC_Root_CA_-_C3.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/emSign_ECC_Root_CA_-_G3.pem. Message:
+  /etc/ssl/certs/emSign_ECC_Root_CA_-_G3.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/emSign_Root_CA_-_C1.pem. Message:
+  /etc/ssl/certs/emSign_Root_CA_-_C1.pem (No such file or directory)
+Warning: there was a problem reading the certificate file /etc/ssl/certs/emSign_Root_CA_-_G1.pem. Message:
+  /etc/ssl/certs/emSign_Root_CA_-_G1.pem (No such file or directory)
+Adding debian:vTrus_ECC_Root_CA.pem
+Adding debian:vTrus_Root_CA.pem
+Adding debian:autodl-signed.pem
+done.
+Setting up openjdk-17-jdk-headless:amd64 (17.0.21.1+2-1~22.04.1) ...
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jar to provide /usr/bin/jar (jar) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jarsigner to provide /usr/bin/jarsigner (jarsigner) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/javac to provide /usr/bin/javac (javac) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/javadoc to provide /usr/bin/javadoc (javadoc) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/javap to provide /usr/bin/javap (javap) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jcmd to provide /usr/bin/jcmd (jcmd) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jdb to provide /usr/bin/jdb (jdb) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jdeprscan to provide /usr/bin/jdeprscan (jdeprscan) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jdeps to provide /usr/bin/jdeps (jdeps) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jfr to provide /usr/bin/jfr (jfr) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jimage to provide /usr/bin/jimage (jimage) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jinfo to provide /usr/bin/jinfo (jinfo) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jlink to provide /usr/bin/jlink (jlink) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jmap to provide /usr/bin/jmap (jmap) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jmod to provide /usr/bin/jmod (jmod) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jps to provide /usr/bin/jps (jps) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jrunscript to provide /usr/bin/jrunscript (jrunscript) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jshell to provide /usr/bin/jshell (jshell) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jstack to provide /usr/bin/jstack (jstack) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jstat to provide /usr/bin/jstat (jstat) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jstatd to provide /usr/bin/jstatd (jstatd) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/serialver to provide /usr/bin/serialver (serialver) in auto mode
+update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jhsdb to provide /usr/bin/jhsdb (jhsdb) in auto mode
+Processing triggers for libc-bin (2.35-0ubuntu3.8) ...
+Processing triggers for ca-certificates (20261130ubuntu0.22.04.1) ...
+Updating certificates in /etc/ssl/certs...
+rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+rehash: warning: skipping autodl-signed.pem,it does not contain exactly one certificate or CRL
+17 added, 51 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+
+Adding debian:D-TRUST_BR_Root_CA_2_2023.pem
+Adding debian:D-TRUST_EV_Root_CA_2_2023.pem
+Adding debian:OISTE_Server_Root_ECC_G1.pem
+Adding debian:OISTE_Server_Root_RSA_G1.pem
+Adding debian:SECOM_TLS_ECC_Root_CA_2024.pem
+Adding debian:SECOM_TLS_RSA_Root_CA_2024.pem
+Adding debian:SecureSign_Root_CA14.pem
+Adding debian:SecureSign_Root_CA15.pem
+Adding debian:SwissSign_RSA_TLS_Root_CA_2022_-_1.pem
+Adding debian:TWCA_CYBER_Root_CA.pem
+Adding debian:Telekom_Security_TLS_ECC_Root_2020.pem
+Adding debian:Telekom_Security_TLS_RSA_Root_2023.pem
+Adding debian:Telia_EC_TLS_Root_CA_v3.pem
+Adding debian:Telia_RSA_TLS_Root_CA_v3.pem
+Adding debian:TrustAsia_TLS_ECC_Root_CA.pem
+Adding debian:TrustAsia_TLS_RSA_Root_CA.pem
+Adding debian:e-Szigno_TLS_Root_CA_2023.pem
+done.
+done.
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-22.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-22.04.1-Ubuntu, mixed mode, sharing)
+javac 17.0.21.1

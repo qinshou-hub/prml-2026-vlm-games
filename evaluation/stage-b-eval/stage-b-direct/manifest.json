@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-16T09:30:48.231842+00:00",
+  "run_name": "stage-b-direct",
+  "config_fingerprint": "818f9c4bbd70d9e3",
+  "config": {
+    "model": "/root/autodl-tmp/prml-final/outputs/stage-b/direct-answer/merged-model",
+    "data_file": "/root/autodl-tmp/prml-final/data/stage-b/validation/games_data_test.json",
+    "prompt_style": "qwen-json",
+    "prompt_template_version": 3,
+    "prompt_suffix": "",
+    "enable_thinking": false,
+    "max_tokens": 4096,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "seed": 0,
+    "tensor_parallel_size": 1,
+    "data_parallel_size": 1,
+    "max_model_len": 8192,
+    "gpu_memory_utilization": 0.9,
+    "batch_size": 4,
+    "sample_per_game": null,
+    "sample_seed": 42,
+    "analyze_after_game": false,
+    "max_num_seqs": 4
+  },
+  "environment": {
+    "python": "3.12.3",
+    "executable": "/root/autodl-tmp/prml-final/env/bin/python",
+    "packages": {
+      "ms-swift": "4.5.3",
+      "vllm": "0.24.0",
+      "transformers": "5.16.1",
+      "torch": "2.11.0",
+      "qwen-vl-utils": "0.0.14",
+      "decord": null
+    },
+    "model_path": "/root/autodl-tmp/prml-final/outputs/stage-b/direct-answer/merged-model",
+    "checks": {
+      "permitted_qwen25vl_3b": true,
+      "qwen25vl_architecture": true,
+      "vllm_recommended_version": true,
+      "swift_installed": true,
+      "transformers_installed": true,
+      "vllm_architecture_registered": true,
+      "swift_model_registered": true
+    },
+    "model_config": {
+      "model_type": "qwen2_5_vl",
+      "architecture": "Qwen2_5_VLForConditionalGeneration",
+      "language_model_only": null
+    },
+    "swift_model_type": "qwen2_5_vl",
+    "swift_model_type_candidates": [
+      "qwen2_5_vl"
+    ],
+    "supported_by_installed_stack": true,
+    "cuda": {
+      "available": true,
+      "device_count": 1
+    }
+  },
+  "games_requested": [
+    "sokoban",
+    "maze"
+  ],
+  "answer_mode_counts": {
+    "free_form": 99,
+    "letter_label": 495,
+    "number_label": 364
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "answer_modes": {
+    "number_label": 503
+  },
+  "answer_mode_sources": {
+    "official_answer_with_options": 503
+  },
+  "label_schemes": {
+    "one_based_numeric": 503
+  },
+  "answer_forms": {
+    "standalone_json": 503
+  },
+  "match_rules": {
+    "exact": 330
+  },
+  "error_types": {
+    "wrong_answer": 173
+  },
+  "format_issues": {},
+  "finish_reasons": {
+    "stop": 503
+  },
+  "option_content": {
+    "uplifts": 8,
+    "ambiguous": 8
+  }
+}

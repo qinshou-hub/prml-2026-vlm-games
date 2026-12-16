@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "evaluation_rules_version": "2.1.0",
+  "generated_at": "2026-12-16T05:35:25.473882+00:00",
+  "git_revision": "362724de0e5f8cfc1c47a2546ab2c66521657e6e",
+  "evaluator": "/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/evaluation/scripts/evaluate_run.py",
+  "evaluator_sha256": "6fe38d2625c56cc515a537afc74e9a9e26b2fd4c7f0f55c0ab4de5ba6be9b4f5",
+  "answer_rules_sha256": "3d09c3c2786c6f33b5cf756d457ac5dfd42cdb3bc47e69924ad7f612d94541f8",
+  "answer_metadata_sha256": "730237e11410ca37d99e7604508c9c1c3f303ef1b9dec06a8a0104a9739dfa90",
+  "inputs": [
+    {
+      "path": "/root/autodl-tmp/prml-final/outputs/stage-a-eval/base-extra4/games/maze.jsonl",
+      "sha256": "5cd4127c72706a1531ff24b3ea639634fd53e710a03f7fab5d8c632d3760eb3f",
+      "size_bytes": 16289,
+      "rows": 4
+    }
+  ],
+  "run_manifests": [
+    {
+      "path": "/root/autodl-tmp/prml-final/outputs/stage-a-eval/base-extra4/manifest.json",
+      "sha256": "d9b61da3d1fdc5a0559fa19326ff34acc921a56b89b211236cffcaf42edf3664",
+      "run_name": "base-extra4",
+      "config_fingerprint": "5aa5a841501c0aeb",
+      "config": {
+        "model": "/root/autodl-tmp/prml-final/models/Qwen2.5-VL-3B-Instruct",
+        "data_file": "/root/autodl-tmp/prml-final/data/validation-extra4/games_data_test.json",
+        "prompt_style": "qwen-json",
+        "prompt_template_version": 3,
+        "prompt_suffix": "",
+        "enable_thinking": false,
+        "max_tokens": 4096,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": -1,
+        "presence_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "seed": 0,
+        "tensor_parallel_size": 1,
+        "data_parallel_size": 1,
+        "max_model_len": 8192,
+        "gpu_memory_utilization": 0.9,
+        "batch_size": 4,
+        "sample_per_game": null,
+        "sample_seed": 42,
+        "analyze_after_game": false,
+        "max_num_seqs": 4
+      }
+    }
+  ],
+  "expectations": {
+    "samples": 4,
+    "games": 1,
+    "samples_per_game": null
+  },
+  "record_layout": "per_game",
+  "allow_mixed_configs": false
+}

@@ -1,0 +1,33 @@
+{
+  "answer_modes": {
+    "number_label": 364
+  },
+  "answer_mode_sources": {
+    "official_answer_with_options": 364
+  },
+  "label_schemes": {
+    "one_based_numeric": 364
+  },
+  "answer_forms": {
+    "missing": 6,
+    "standalone_json": 358
+  },
+  "match_rules": {
+    "exact": 201
+  },
+  "error_types": {
+    "missing_answer": 6,
+    "wrong_answer": 157
+  },
+  "format_issues": {
+    "missing_answer": 6
+  },
+  "finish_reasons": {
+    "length": 6,
+    "stop": 358
+  },
+  "option_content": {
+    "uplifts": 5,
+    "ambiguous": 5
+  }
+}

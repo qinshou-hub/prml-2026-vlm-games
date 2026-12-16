@@ -1,0 +1,32 @@
+{
+  "split_seed": 20261216,
+  "sokoban_generation_seed": 20261216,
+  "maze_generation_seed": null,
+  "counts": {
+    "sokoban:train": 3521,
+    "sokoban:validation": 364,
+    "maze:train": 5364,
+    "maze:validation": 594
+  },
+  "train_states": 1778,
+  "validation_states": 197,
+  "train_validation_overlap": 0,
+  "old_and_course_test_state_overlap": 0,
+  "duplicate_rows_removed": 150,
+  "max_sequence_tokens": 1109,
+  "training_max_length": 2048,
+  "effective_training_rows": 8884,
+  "raw_audits": {
+    "sokoban": {
+      "samples": 3993,
+      "overlap_rows": 0,
+      "overlap_ids": []
+    },
+    "maze": {
+      "samples": 6000,
+      "overlap_rows": 0,
+      "overlap_ids": []
+    }
+  }
+}
+STAGE_B_DATA_READY

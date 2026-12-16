@@ -1,0 +1,232 @@
+{
+  "paired_results": {
+    "both_correct": 66,
+    "both_wrong": 24,
+    "answer_only": 13,
+    "analysis_only": 9
+  },
+  "by_question": {
+    "maze:q1": {
+      "n": 12,
+      "answer_correct": 12,
+      "analysis_correct": 12,
+      "both_correct": 12
+    },
+    "maze:q2": {
+      "n": 12,
+      "answer_correct": 12,
+      "analysis_correct": 12,
+      "both_correct": 12
+    },
+    "maze:q3": {
+      "n": 10,
+      "answer_correct": 10,
+      "analysis_correct": 8,
+      "both_correct": 8,
+      "answer_only": 2
+    },
+    "maze:q4": {
+      "n": 10,
+      "answer_correct": 1,
+      "analysis_correct": 1,
+      "both_wrong": 8,
+      "analysis_only": 1,
+      "answer_only": 1
+    },
+    "maze:q5": {
+      "n": 12,
+      "answer_correct": 6,
+      "analysis_correct": 3,
+      "both_wrong": 6,
+      "answer_only": 3,
+      "both_correct": 3
+    },
+    "maze:q6": {
+      "n": 12,
+      "answer_correct": 12,
+      "analysis_correct": 11,
+      "both_correct": 11,
+      "answer_only": 1
+    },
+    "sokoban:q1": {
+      "n": 12,
+      "answer_correct": 4,
+      "analysis_correct": 5,
+      "both_wrong": 4,
+      "analysis_only": 4,
+      "answer_only": 3,
+      "both_correct": 1
+    },
+    "sokoban:q2": {
+      "n": 5,
+      "answer_correct": 1,
+      "analysis_correct": 3,
+      "analysis_only": 2,
+      "both_wrong": 2,
+      "both_correct": 1
+    },
+    "sokoban:q3": {
+      "n": 5,
+      "answer_correct": 1,
+      "analysis_correct": 0,
+      "both_wrong": 4,
+      "answer_only": 1
+    },
+    "sokoban:q4": {
+      "n": 12,
+      "answer_correct": 12,
+      "analysis_correct": 11,
+      "both_correct": 11,
+      "answer_only": 1
+    },
+    "sokoban:q5": {
+      "n": 5,
+      "answer_correct": 4,
+      "analysis_correct": 5,
+      "both_correct": 4,
+      "analysis_only": 1
+    },
+    "sokoban:q6": {
+      "n": 5,
+      "answer_correct": 4,
+      "analysis_correct": 4,
+      "answer_only": 1,
+      "both_correct": 3,
+      "analysis_only": 1
+    }
+  },
+  "quality_by_question": {
+    "maze:q1": {
+      "n": 100,
+      "checked": 100,
+      "invalid_reference": 0,
+      "analysis_label_checked": 100,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 26,
+      "max_analysis_words": 26
+    },
+    "maze:q2": {
+      "n": 100,
+      "checked": 100,
+      "invalid_reference": 0,
+      "analysis_label_checked": 100,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 26,
+      "max_analysis_words": 26
+    },
+    "maze:q3": {
+      "n": 100,
+      "checked": 100,
+      "invalid_reference": 0,
+      "analysis_label_checked": 100,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 67,
+      "mean_analysis_words": 302.1,
+      "max_analysis_words": 762
+    },
+    "maze:q4": {
+      "n": 100,
+      "checked": 100,
+      "invalid_reference": 0,
+      "analysis_label_checked": 0,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 70,
+      "mean_analysis_words": 419.7,
+      "max_analysis_words": 970
+    },
+    "maze:q5": {
+      "n": 100,
+      "checked": 100,
+      "invalid_reference": 0,
+      "analysis_label_checked": 100,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 24.0,
+      "max_analysis_words": 27
+    },
+    "maze:q6": {
+      "n": 100,
+      "checked": 100,
+      "invalid_reference": 0,
+      "analysis_label_checked": 100,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 24,
+      "max_analysis_words": 24
+    },
+    "sokoban:q1": {
+      "n": 100,
+      "checked": 100,
+      "invalid_reference": 0,
+      "analysis_label_checked": 100,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 145.3,
+      "max_analysis_words": 201
+    },
+    "sokoban:q2": {
+      "n": 50,
+      "checked": 50,
+      "invalid_reference": 0,
+      "analysis_label_checked": 50,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 111.1,
+      "max_analysis_words": 156
+    },
+    "sokoban:q3": {
+      "n": 50,
+      "checked": 50,
+      "invalid_reference": 0,
+      "analysis_label_checked": 50,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 131.1,
+      "max_analysis_words": 298
+    },
+    "sokoban:q4": {
+      "n": 100,
+      "checked": 100,
+      "invalid_reference": 0,
+      "analysis_label_checked": 100,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 37.0,
+      "max_analysis_words": 42
+    },
+    "sokoban:q5": {
+      "n": 50,
+      "checked": 50,
+      "invalid_reference": 0,
+      "analysis_label_checked": 50,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 45,
+      "max_analysis_words": 45
+    },
+    "sokoban:q6": {
+      "n": 50,
+      "checked": 50,
+      "invalid_reference": 0,
+      "analysis_label_checked": 50,
+      "label_mismatches": 0,
+      "invalid_step_samples": 0,
+      "backtracking_samples": 0,
+      "mean_analysis_words": 51.7,
+      "max_analysis_words": 93
+    }
+  }
+}

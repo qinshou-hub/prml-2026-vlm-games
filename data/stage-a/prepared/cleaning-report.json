@@ -1,0 +1,4972 @@
+{
+  "checks": {
+    "train": {
+      "rows": 879,
+      "max_sequence_tokens": 970,
+      "mean_sequence_tokens": 543.2582480091013
+    },
+    "effective_training_rows": 876,
+    "validation": {
+      "rows": 112,
+      "max_sequence_tokens": 865,
+      "mean_sequence_tokens": 534.125
+    }
+  },
+  "records": [
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00001-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00001-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00001-00003",
+      "tokens": 597
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00001-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00001-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00001-00006",
+      "tokens": 624
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00002-00001",
+      "tokens": 732
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00002-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00003-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00003-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00003-00003",
+      "tokens": 454
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00003-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00003-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00003-00006",
+      "tokens": 489
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00004-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00004-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00005-00001",
+      "tokens": 724
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00005-00002",
+      "tokens": 751
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00005-00003",
+      "tokens": 637
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00005-00004",
+      "tokens": 588
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00005-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00005-00006",
+      "tokens": 744
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00006-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00006-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00007-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00007-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00007-00003",
+      "tokens": 613
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00007-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00007-00005",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00007-00006",
+      "tokens": 680
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00008-00001",
+      "tokens": 727
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00008-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00010-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00010-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00011-00001",
+      "tokens": 726
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00011-00002",
+      "tokens": 751
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00011-00003",
+      "tokens": 638
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00011-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00011-00005",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00011-00006",
+      "tokens": 817
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00013-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00013-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00013-00003",
+      "tokens": 613
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00013-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00013-00005",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00013-00006",
+      "tokens": 714
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00014-00001",
+      "tokens": 722
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00014-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00015-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00015-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00015-00003",
+      "tokens": 450
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00015-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00015-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00015-00006",
+      "tokens": 475
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00016-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00016-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00017-00001",
+      "tokens": 725
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00017-00002",
+      "tokens": 759
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00017-00003",
+      "tokens": 625
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00017-00004",
+      "tokens": 588
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00017-00005",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00017-00006",
+      "tokens": 708
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00018-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00018-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00019-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00019-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00019-00003",
+      "tokens": 633
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00019-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00019-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00019-00006",
+      "tokens": 680
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00020-00001",
+      "tokens": 723
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00020-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00021-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00021-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00021-00003",
+      "tokens": 442
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00021-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00021-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00021-00006",
+      "tokens": 467
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00022-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00022-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00023-00001",
+      "tokens": 725
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00023-00002",
+      "tokens": 754
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00023-00003",
+      "tokens": 605
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00023-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00023-00005",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00023-00006",
+      "tokens": 710
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00024-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00024-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00025-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00025-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00025-00003",
+      "tokens": 637
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00025-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00025-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00025-00006",
+      "tokens": 628
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00026-00001",
+      "tokens": 722
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00026-00004",
+      "tokens": 590
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00027-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00027-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00027-00003",
+      "tokens": 446
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00027-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00027-00005",
+      "tokens": 427
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00027-00006",
+      "tokens": 469
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00028-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00028-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00029-00001",
+      "tokens": 723
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00029-00002",
+      "tokens": 753
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00029-00003",
+      "tokens": 634
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00029-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00029-00005",
+      "tokens": 588
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00029-00006",
+      "tokens": 730
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00030-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00030-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00031-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00031-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00031-00003",
+      "tokens": 613
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00031-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00031-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00031-00006",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00032-00001",
+      "tokens": 725
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00032-00004",
+      "tokens": 588
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00033-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00033-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00033-00003",
+      "tokens": 446
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00033-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00033-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00033-00006",
+      "tokens": 471
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00034-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00034-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00035-00001",
+      "tokens": 723
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00035-00002",
+      "tokens": 764
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00035-00003",
+      "tokens": 638
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00035-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00035-00005",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00035-00006",
+      "tokens": 702
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00036-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00036-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00037-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00037-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00037-00003",
+      "tokens": 601
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00037-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00037-00005",
+      "tokens": 584
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00037-00006",
+      "tokens": 692
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00038-00001",
+      "tokens": 723
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00038-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00040-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00040-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00041-00001",
+      "tokens": 725
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00041-00002",
+      "tokens": 752
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00041-00003",
+      "tokens": 634
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00041-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00041-00005",
+      "tokens": 589
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00041-00006",
+      "tokens": 694
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00042-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00042-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00043-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00043-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00043-00003",
+      "tokens": 633
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00043-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00043-00005",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00043-00006",
+      "tokens": 708
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00045-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00045-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00045-00003",
+      "tokens": 450
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00045-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00045-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00045-00006",
+      "tokens": 475
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00046-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00046-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00047-00001",
+      "tokens": 725
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00047-00002",
+      "tokens": 762
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00047-00003",
+      "tokens": 614
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00047-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00047-00005",
+      "tokens": 590
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00047-00006",
+      "tokens": 831
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00048-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00048-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00049-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00049-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00049-00003",
+      "tokens": 609
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00049-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00049-00005",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00049-00006",
+      "tokens": 630
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00051-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00051-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00051-00003",
+      "tokens": 442
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00051-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00051-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00051-00006",
+      "tokens": 505
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00052-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00052-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00053-00001",
+      "tokens": 725
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00053-00002",
+      "tokens": 763
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00053-00003",
+      "tokens": 638
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00053-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00053-00005",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00053-00006",
+      "tokens": 789
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00054-00001",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00054-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00055-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00055-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00055-00003",
+      "tokens": 605
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00055-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00055-00005",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00055-00006",
+      "tokens": 650
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00056-00001",
+      "tokens": 723
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00056-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00057-00001",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00057-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00057-00003",
+      "tokens": 450
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00057-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00057-00005",
+      "tokens": 427
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00057-00006",
+      "tokens": 469
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00058-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00058-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00059-00001",
+      "tokens": 724
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00059-00002",
+      "tokens": 758
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00059-00003",
+      "tokens": 605
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00059-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00059-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00059-00006",
+      "tokens": 785
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00060-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00060-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00061-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00061-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00061-00003",
+      "tokens": 633
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00061-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00061-00005",
+      "tokens": 584
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00061-00006",
+      "tokens": 628
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00063-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00063-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00063-00003",
+      "tokens": 442
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00063-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00063-00005",
+      "tokens": 427
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00063-00006",
+      "tokens": 503
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00064-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00064-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00065-00001",
+      "tokens": 729
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00065-00002",
+      "tokens": 751
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00065-00003",
+      "tokens": 626
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00065-00004",
+      "tokens": 588
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00065-00005",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00065-00006",
+      "tokens": 658
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00066-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00066-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00067-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00067-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00067-00003",
+      "tokens": 617
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00067-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00067-00005",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00067-00006",
+      "tokens": 670
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00068-00001",
+      "tokens": 747
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00068-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00069-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00069-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00069-00003",
+      "tokens": 450
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00069-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00069-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00069-00006",
+      "tokens": 467
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00070-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00070-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00071-00001",
+      "tokens": 723
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00071-00002",
+      "tokens": 756
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00071-00003",
+      "tokens": 654
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00071-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00071-00005",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00071-00006",
+      "tokens": 624
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00073-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00073-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00073-00003",
+      "tokens": 601
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00073-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00073-00005",
+      "tokens": 582
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00073-00006",
+      "tokens": 664
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00074-00001",
+      "tokens": 723
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00074-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00076-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00076-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00077-00001",
+      "tokens": 724
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00077-00002",
+      "tokens": 751
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00077-00003",
+      "tokens": 597
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00077-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00077-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00077-00006",
+      "tokens": 632
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00078-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00078-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00080-00001",
+      "tokens": 726
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00080-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00081-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00081-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00081-00003",
+      "tokens": 442
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00081-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00081-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00081-00006",
+      "tokens": 499
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00082-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00082-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00083-00001",
+      "tokens": 729
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00083-00002",
+      "tokens": 753
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00083-00003",
+      "tokens": 637
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00083-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00083-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00083-00006",
+      "tokens": 771
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00084-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00084-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00085-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00085-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00085-00003",
+      "tokens": 617
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00085-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00085-00005",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00085-00006",
+      "tokens": 656
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00086-00001",
+      "tokens": 724
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00086-00004",
+      "tokens": 588
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00088-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00088-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00089-00001",
+      "tokens": 724
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00089-00002",
+      "tokens": 754
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00089-00003",
+      "tokens": 622
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00089-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00089-00005",
+      "tokens": 588
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00089-00006",
+      "tokens": 684
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00090-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00090-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00091-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00091-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00091-00003",
+      "tokens": 629
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00091-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00091-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00091-00006",
+      "tokens": 616
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00092-00001",
+      "tokens": 724
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00092-00004",
+      "tokens": 587
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00093-00001",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00093-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00093-00003",
+      "tokens": 462
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00093-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00093-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00093-00006",
+      "tokens": 489
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00095-00001",
+      "tokens": 724
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00095-00002",
+      "tokens": 755
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00095-00003",
+      "tokens": 625
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00095-00004",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00095-00005",
+      "tokens": 586
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00095-00006",
+      "tokens": 690
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00096-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00096-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00097-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00097-00002",
+      "tokens": 715
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00097-00003",
+      "tokens": 629
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00097-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00097-00005",
+      "tokens": 583
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00097-00006",
+      "tokens": 688
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00099-00001",
+      "tokens": 504
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00099-00002",
+      "tokens": 533
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00099-00003",
+      "tokens": 458
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00099-00004",
+      "tokens": 430
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00099-00005",
+      "tokens": 428
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00099-00006",
+      "tokens": 471
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00100-00001",
+      "tokens": 686
+    },
+    {
+      "split": "train",
+      "data_id": "sokoban-data-00100-00004",
+      "tokens": 585
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00000_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00000_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00000_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00000_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00000_03",
+      "tokens": 552
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00000_04",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00001_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00001_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00001_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00001_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00001_03",
+      "tokens": 556
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00001_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00002_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00002_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00002_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00002_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00002_03",
+      "tokens": 580
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00002_04",
+      "tokens": 445
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00003_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00003_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00003_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00003_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00003_03",
+      "tokens": 590
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00003_04",
+      "tokens": 445
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00004_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00004_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00004_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00004_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00004_03",
+      "tokens": 576
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00004_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00005_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00005_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00005_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00005_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00005_03",
+      "tokens": 632
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00005_04",
+      "tokens": 457
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00006_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00006_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00006_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00006_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00006_03",
+      "tokens": 628
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00006_04",
+      "tokens": 453
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00007_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00007_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00007_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00007_05",
+      "tokens": 492
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00007_03",
+      "tokens": 522
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00007_04",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00008_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00008_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00008_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00008_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00008_03",
+      "tokens": 676
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00008_04",
+      "tokens": 461
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00009_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00009_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00009_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00009_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00009_03",
+      "tokens": 570
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00009_04",
+      "tokens": 445
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00010_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00010_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00010_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00010_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00010_03",
+      "tokens": 600
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00010_04",
+      "tokens": 445
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00011_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00011_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00011_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00011_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00011_03",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00011_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00013_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00013_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00013_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00013_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00013_03",
+      "tokens": 560
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00013_04",
+      "tokens": 445
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00014_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00014_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00014_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00014_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00014_03",
+      "tokens": 584
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00014_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00015_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00015_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00015_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00015_05",
+      "tokens": 492
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00015_03",
+      "tokens": 518
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00015_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00016_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00016_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00016_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00016_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00016_03",
+      "tokens": 552
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00016_04",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00018_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00018_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00018_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00018_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00018_03",
+      "tokens": 574
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00018_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00019_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00019_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00019_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00019_05",
+      "tokens": 492
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00019_03",
+      "tokens": 518
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00019_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00020_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00020_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00020_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00020_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00020_03",
+      "tokens": 652
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00020_04",
+      "tokens": 457
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00021_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00021_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00021_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00021_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00021_03",
+      "tokens": 518
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00021_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00022_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00022_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00022_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00022_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00022_03",
+      "tokens": 566
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00022_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00023_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00023_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00023_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00023_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00023_03",
+      "tokens": 552
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00023_04",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00024_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00024_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00024_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00024_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00024_03",
+      "tokens": 608
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00024_04",
+      "tokens": 453
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00026_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00026_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00026_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00026_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00026_03",
+      "tokens": 552
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00026_04",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00027_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00027_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00027_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00027_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00027_03",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00027_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00028_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00028_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00028_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00028_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00028_03",
+      "tokens": 556
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00028_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00029_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00029_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00029_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00029_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00029_03",
+      "tokens": 616
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00029_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00030_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00030_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00030_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00030_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00030_03",
+      "tokens": 526
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00030_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00031_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00031_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00031_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00031_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00031_03",
+      "tokens": 654
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00031_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00032_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00032_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00032_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00032_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00032_03",
+      "tokens": 608
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00032_04",
+      "tokens": 453
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00033_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00033_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00033_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00033_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00033_03",
+      "tokens": 526
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00033_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00035_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00035_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00035_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00035_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00035_03",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00035_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00036_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00036_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00036_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00036_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00036_03",
+      "tokens": 706
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00036_04",
+      "tokens": 461
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00037_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00037_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00037_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00037_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00037_03",
+      "tokens": 618
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00037_04",
+      "tokens": 453
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00038_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00038_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00038_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00038_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00038_03",
+      "tokens": 634
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00038_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00039_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00039_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00039_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00039_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00039_03",
+      "tokens": 574
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00039_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00040_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00040_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00040_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00040_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00040_03",
+      "tokens": 676
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00040_04",
+      "tokens": 461
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00041_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00041_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00041_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00041_05",
+      "tokens": 484
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00041_03",
+      "tokens": 606
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00041_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00042_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00042_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00042_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00042_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00042_03",
+      "tokens": 594
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00042_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00043_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00043_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00043_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00043_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00043_03",
+      "tokens": 590
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00043_04",
+      "tokens": 445
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00044_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00044_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00044_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00044_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00044_03",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00044_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00045_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00045_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00045_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00045_05",
+      "tokens": 480
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00045_03",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00045_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00046_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00046_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00046_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00046_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00046_03",
+      "tokens": 576
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00046_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00047_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00047_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00047_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00047_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00047_03",
+      "tokens": 604
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00047_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00048_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00048_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00048_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00048_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00048_03",
+      "tokens": 564
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00048_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00049_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00049_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00049_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00049_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00049_03",
+      "tokens": 614
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00049_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00050_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00050_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00050_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00050_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00050_03",
+      "tokens": 516
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00050_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00052_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00052_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00052_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00052_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00052_03",
+      "tokens": 606
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00052_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00053_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00053_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00053_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00053_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00053_03",
+      "tokens": 580
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00053_04",
+      "tokens": 445
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00055_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00055_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00055_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00055_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00055_03",
+      "tokens": 576
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00055_04",
+      "tokens": 441
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00056_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00056_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00056_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00056_05",
+      "tokens": 482
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00056_03",
+      "tokens": 570
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00056_04",
+      "tokens": 445
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00057_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00057_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00057_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00057_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00057_03",
+      "tokens": 492
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00057_04",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00058_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00058_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00058_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00058_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00058_03",
+      "tokens": 654
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00058_04",
+      "tokens": 449
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00059_01",
+      "tokens": 437
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00059_02",
+      "tokens": 438
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00059_06",
+      "tokens": 451
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00059_05",
+      "tokens": 488
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00059_03",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00059_04",
+      "tokens": 433
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00060_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00060_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00060_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00060_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00060_03",
+      "tokens": 708
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00060_04",
+      "tokens": 513
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00061_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00061_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00061_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00061_05",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00061_03",
+      "tokens": 748
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00061_04",
+      "tokens": 513
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00062_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00062_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00062_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00062_05",
+      "tokens": 541
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00062_03",
+      "tokens": 970
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00064_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00064_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00064_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00064_05",
+      "tokens": 545
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00064_03",
+      "tokens": 734
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00064_04",
+      "tokens": 509
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00065_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00065_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00065_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00065_05",
+      "tokens": 539
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00065_03",
+      "tokens": 594
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00065_04",
+      "tokens": 489
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00066_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00066_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00066_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00066_05",
+      "tokens": 539
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00066_03",
+      "tokens": 882
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00066_04",
+      "tokens": 540
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00067_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00067_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00067_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00067_05",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00067_03",
+      "tokens": 762
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00067_04",
+      "tokens": 517
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00068_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00068_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00068_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00068_05",
+      "tokens": 536
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00068_03",
+      "tokens": 826
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00068_04",
+      "tokens": 522
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00069_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00069_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00069_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00069_05",
+      "tokens": 539
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00069_03",
+      "tokens": 612
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00069_04",
+      "tokens": 497
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00070_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00070_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00070_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00070_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00070_03",
+      "tokens": 626
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00070_04",
+      "tokens": 501
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00071_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00071_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00071_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00071_05",
+      "tokens": 545
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00071_03",
+      "tokens": 674
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00071_04",
+      "tokens": 509
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00072_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00072_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00072_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00072_05",
+      "tokens": 539
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00072_03",
+      "tokens": 622
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00072_04",
+      "tokens": 497
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00073_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00073_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00073_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00073_05",
+      "tokens": 545
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00073_03",
+      "tokens": 794
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00073_04",
+      "tokens": 509
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00075_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00075_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00075_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00075_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00075_03",
+      "tokens": 754
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00075_04",
+      "tokens": 509
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00076_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00076_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00076_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00076_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00076_03",
+      "tokens": 618
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00076_04",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00077_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00077_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00077_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00077_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00077_03",
+      "tokens": 738
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00077_04",
+      "tokens": 513
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00078_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00078_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00078_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00078_05",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00078_03",
+      "tokens": 696
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00078_04",
+      "tokens": 501
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00079_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00079_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00079_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00079_05",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00079_03",
+      "tokens": 598
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00079_04",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00080_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00080_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00080_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00080_05",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00080_03",
+      "tokens": 652
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00080_04",
+      "tokens": 497
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00081_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00081_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00081_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00081_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00081_03",
+      "tokens": 718
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00081_04",
+      "tokens": 513
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00082_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00082_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00082_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00082_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00082_03",
+      "tokens": 776
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00082_04",
+      "tokens": 522
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00083_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00083_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00083_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00083_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00083_03",
+      "tokens": 666
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00083_04",
+      "tokens": 501
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00084_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00084_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00084_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00084_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00084_03",
+      "tokens": 660
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00084_04",
+      "tokens": 505
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00085_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00085_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00085_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00085_05",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00085_03",
+      "tokens": 710
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00085_04",
+      "tokens": 505
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00086_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00086_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00086_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00086_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00086_03",
+      "tokens": 816
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00086_04",
+      "tokens": 522
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00087_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00087_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00087_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00087_05",
+      "tokens": 538
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00087_03",
+      "tokens": 776
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00087_04",
+      "tokens": 522
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00088_01",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00088_02",
+      "tokens": 494
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00088_06",
+      "tokens": 508
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00088_05",
+      "tokens": 545
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00088_03",
+      "tokens": 904
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00088_04",
+      "tokens": 532
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00089_01",
+      "tokens": 493
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00089_02",
+      "tokens": 495
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00089_06",
+      "tokens": 507
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00089_05",
+      "tokens": 544
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00089_03",
+      "tokens": 700
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00089_04",
+      "tokens": 505
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00091_01",
+      "tokens": 593
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00091_02",
+      "tokens": 594
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00091_06",
+      "tokens": 607
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00091_05",
+      "tokens": 638
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00091_03",
+      "tokens": 817
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00091_04",
+      "tokens": 612
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00092_01",
+      "tokens": 598
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00092_02",
+      "tokens": 594
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00092_06",
+      "tokens": 613
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00092_05",
+      "tokens": 642
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00092_03",
+      "tokens": 872
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00092_04",
+      "tokens": 617
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00094_01",
+      "tokens": 599
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00094_02",
+      "tokens": 593
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00094_06",
+      "tokens": 614
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00094_05",
+      "tokens": 653
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00094_03",
+      "tokens": 802
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00095_01",
+      "tokens": 598
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00095_02",
+      "tokens": 594
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00095_06",
+      "tokens": 613
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00095_05",
+      "tokens": 648
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00095_04",
+      "tokens": 610
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00096_01",
+      "tokens": 598
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00096_02",
+      "tokens": 599
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00096_06",
+      "tokens": 613
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00096_05",
+      "tokens": 648
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00096_03",
+      "tokens": 905
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00096_04",
+      "tokens": 633
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00097_01",
+      "tokens": 598
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00097_02",
+      "tokens": 599
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00097_06",
+      "tokens": 613
+    },
+    {
+      "split": "train",
+      "data_id": "maze_00097_05",
+      "tokens": 642
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00009-00001",
+      "tokens": 504
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00009-00002",
+      "tokens": 533
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00009-00003",
+      "tokens": 450
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00009-00004",
+      "tokens": 430
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00009-00005",
+      "tokens": 427
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00009-00006",
+      "tokens": 473
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00012-00001",
+      "tokens": 504
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00012-00004",
+      "tokens": 430
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00039-00001",
+      "tokens": 504
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00039-00002",
+      "tokens": 533
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00039-00003",
+      "tokens": 446
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00039-00004",
+      "tokens": 430
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00039-00005",
+      "tokens": 428
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00039-00006",
+      "tokens": 465
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00044-00001",
+      "tokens": 723
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00044-00004",
+      "tokens": 585
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00050-00001",
+      "tokens": 724
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00050-00004",
+      "tokens": 587
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00062-00001",
+      "tokens": 724
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00062-00004",
+      "tokens": 587
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00072-00001",
+      "tokens": 504
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00072-00004",
+      "tokens": 430
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00075-00001",
+      "tokens": 504
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00075-00002",
+      "tokens": 533
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00075-00003",
+      "tokens": 446
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00075-00004",
+      "tokens": 430
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00075-00005",
+      "tokens": 428
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00075-00006",
+      "tokens": 467
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00079-00001",
+      "tokens": 686
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00079-00002",
+      "tokens": 715
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00079-00003",
+      "tokens": 625
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00079-00004",
+      "tokens": 585
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00079-00005",
+      "tokens": 587
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00079-00006",
+      "tokens": 670
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00087-00001",
+      "tokens": 504
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00087-00002",
+      "tokens": 533
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00087-00003",
+      "tokens": 466
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00087-00004",
+      "tokens": 430
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00087-00005",
+      "tokens": 428
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00087-00006",
+      "tokens": 473
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00094-00001",
+      "tokens": 686
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00094-00004",
+      "tokens": 585
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00098-00001",
+      "tokens": 723
+    },
+    {
+      "split": "validation",
+      "data_id": "sokoban-data-00098-00004",
+      "tokens": 587
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00012_01",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00012_02",
+      "tokens": 438
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00012_06",
+      "tokens": 451
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00012_05",
+      "tokens": 480
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00012_03",
+      "tokens": 598
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00012_04",
+      "tokens": 453
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00017_01",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00017_02",
+      "tokens": 438
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00017_06",
+      "tokens": 451
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00017_05",
+      "tokens": 488
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00017_03",
+      "tokens": 572
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00017_04",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00025_01",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00025_02",
+      "tokens": 438
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00025_06",
+      "tokens": 451
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00025_05",
+      "tokens": 488
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00025_03",
+      "tokens": 628
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00025_04",
+      "tokens": 453
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00034_01",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00034_02",
+      "tokens": 438
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00034_06",
+      "tokens": 451
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00034_05",
+      "tokens": 488
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00034_03",
+      "tokens": 580
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00034_04",
+      "tokens": 445
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00051_01",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00051_02",
+      "tokens": 438
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00051_06",
+      "tokens": 451
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00051_05",
+      "tokens": 488
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00051_03",
+      "tokens": 582
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00051_04",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00054_01",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00054_02",
+      "tokens": 438
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00054_06",
+      "tokens": 451
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00054_05",
+      "tokens": 488
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00054_03",
+      "tokens": 572
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00054_04",
+      "tokens": 437
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00063_01",
+      "tokens": 493
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00063_02",
+      "tokens": 494
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00063_06",
+      "tokens": 507
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00063_05",
+      "tokens": 544
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00063_03",
+      "tokens": 690
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00063_04",
+      "tokens": 505
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00074_01",
+      "tokens": 494
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00074_02",
+      "tokens": 494
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00074_06",
+      "tokens": 508
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00074_05",
+      "tokens": 549
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00074_03",
+      "tokens": 842
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00074_04",
+      "tokens": 517
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00090_01",
+      "tokens": 603
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00090_02",
+      "tokens": 593
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00090_06",
+      "tokens": 618
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00090_05",
+      "tokens": 646
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00093_01",
+      "tokens": 598
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00093_02",
+      "tokens": 594
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00093_06",
+      "tokens": 613
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00093_05",
+      "tokens": 648
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00093_03",
+      "tokens": 865
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00093_04",
+      "tokens": 610
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00098_01",
+      "tokens": 592
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00098_02",
+      "tokens": 599
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00098_06",
+      "tokens": 606
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00098_05",
+      "tokens": 639
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00098_03",
+      "tokens": 742
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00098_04",
+      "tokens": 597
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00099_01",
+      "tokens": 592
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00099_02",
+      "tokens": 599
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00099_06",
+      "tokens": 606
+    },
+    {
+      "split": "validation",
+      "data_id": "maze_00099_05",
+      "tokens": 643
+    }
+  ]
+}

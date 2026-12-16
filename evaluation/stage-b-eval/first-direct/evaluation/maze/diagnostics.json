@@ -1,0 +1,31 @@
+{
+  "answer_modes": {
+    "free_form": 99,
+    "letter_label": 495
+  },
+  "answer_mode_sources": {
+    "no_options": 99,
+    "official_answer_with_options": 495
+  },
+  "label_schemes": {
+    "None": 99,
+    "alphabetic": 495
+  },
+  "answer_forms": {
+    "standalone_json": 594
+  },
+  "match_rules": {
+    "exact": 461
+  },
+  "error_types": {
+    "wrong_answer": 133
+  },
+  "format_issues": {},
+  "finish_reasons": {
+    "stop": 594
+  },
+  "option_content": {
+    "uplifts": 0,
+    "ambiguous": 0
+  }
+}

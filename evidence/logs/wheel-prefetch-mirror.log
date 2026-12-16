@@ -1,0 +1,68 @@
+Resolved mirror URL: vllm-0.24.0-cp38-abi3-manylinux_2_28_x86_64.whl
+Resolved mirror URL: torch-2.11.0-cp312-cp312-manylinux_2_28_x86_64.whl
+Resolved mirror URL: nvidia_cudnn_cu13-9.19.0.56-py3-none-manylinux_2_27_x86_64.whl
+Resolved mirror URL: nvidia_cusparselt_cu13-0.8.0-py3-none-manylinux2014_x86_64.whl
+Resolved mirror URL: nvidia_nccl_cu13-2.28.9-py3-none-manylinux_2_18_x86_64.whl
+Resolved mirror URL: nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Resolved mirror URL: triton-3.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+
+12/16 01:59:26 [[1;32mNOTICE[0m] Downloading 7 item(s)
+
+12/16 01:59:27 [[1;31mERROR[0m] CUID#9 - Download aborted. URI=http://mirrors.aliyun.com/pypi/packages/a3/22/0b4b932655d17a6da1b92fa92ab12844b053bb2ac2475e179ba6f043da1e/nvidia_cudnn_cu13-9.19.0.56-py3-none-manylinux_2_27_x86_64.whl
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=http://mirrors.aliyun.com/pypi/packages/a3/22/0b4b932655d17a6da1b92fa92ab12844b053bb2ac2475e179ba6f043da1e/nvidia_cudnn_cu13-9.19.0.56-py3-none-manylinux_2_27_x86_64.whl
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+
+12/16 01:59:27 [[1;32mNOTICE[0m] Download GID#f382021884205dd0 not complete: /root/autodl-tmp/prml-final/wheelhouse/nvidia_cudnn_cu13-9.19.0.56-py3-none-manylinux_2_27_x86_64.whl
+
+12/16 01:59:27 [[1;31mERROR[0m] CUID#7 - Download aborted. URI=http://mirrors.aliyun.com/pypi/packages/00/33/3f0abda52acff437a471cf3a2bf204213eb4102975b2677512cd76f2b45e/vllm-0.24.0-cp38-abi3-manylinux_2_28_x86_64.whl
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=http://mirrors.aliyun.com/pypi/packages/00/33/3f0abda52acff437a471cf3a2bf204213eb4102975b2677512cd76f2b45e/vllm-0.24.0-cp38-abi3-manylinux_2_28_x86_64.whl
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+
+12/16 01:59:27 [[1;32mNOTICE[0m] Download GID#9796b4b56f521c54 not complete: /root/autodl-tmp/prml-final/wheelhouse/vllm-0.24.0-cp38-abi3-manylinux_2_28_x86_64.whl
+
+12/16 01:59:27 [[1;31mERROR[0m] CUID#8 - Download aborted. URI=http://mirrors.aliyun.com/pypi/packages/1a/c9/82638ef24d7877510f83baf821f5619a61b45568ce21c0a87a91576510aa/torch-2.11.0-cp312-cp312-manylinux_2_28_x86_64.whl
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=http://mirrors.aliyun.com/pypi/packages/1a/c9/82638ef24d7877510f83baf821f5619a61b45568ce21c0a87a91576510aa/torch-2.11.0-cp312-cp312-manylinux_2_28_x86_64.whl
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+
+12/16 01:59:27 [[1;32mNOTICE[0m] Download GID#7570cd9da18ef621 not complete: /root/autodl-tmp/prml-final/wheelhouse/torch-2.11.0-cp312-cp312-manylinux_2_28_x86_64.whl
+
+12/16 01:59:27 [[1;31mERROR[0m] CUID#10 - Download aborted. URI=http://mirrors.aliyun.com/pypi/packages/fd/53/43b0d71f4e702fa9733f8b4571fdca50a8813f1e450b656c239beff12315/nvidia_cusparselt_cu13-0.8.0-py3-none-manylinux2014_x86_64.whl
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=http://mirrors.aliyun.com/pypi/packages/fd/53/43b0d71f4e702fa9733f8b4571fdca50a8813f1e450b656c239beff12315/nvidia_cusparselt_cu13-0.8.0-py3-none-manylinux2014_x86_64.whl
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+
+12/16 01:59:27 [[1;32mNOTICE[0m] Download GID#6188ad48ee7ae4ff not complete: /root/autodl-tmp/prml-final/wheelhouse/nvidia_cusparselt_cu13-0.8.0-py3-none-manylinux2014_x86_64.whl
+
+12/16 01:59:27 [[1;31mERROR[0m] CUID#12 - Download aborted. URI=http://mirrors.aliyun.com/pypi/packages/3c/35/a9bf80a609e74e3b000fef598933235c908fcefcef9026042b8e6dfde2a9/nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=http://mirrors.aliyun.com/pypi/packages/3c/35/a9bf80a609e74e3b000fef598933235c908fcefcef9026042b8e6dfde2a9/nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+
+12/16 01:59:27 [[1;32mNOTICE[0m] Download GID#1fe1027a5160e23a not complete: /root/autodl-tmp/prml-final/wheelhouse/nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+
+12/16 01:59:27 [[1;31mERROR[0m] CUID#11 - Download aborted. URI=http://mirrors.aliyun.com/pypi/packages/b0/b4/878fefaad5b2bcc6fcf8d474a25e3e3774bc5133e4b58adff4d0bca238bc/nvidia_nccl_cu13-2.28.9-py3-none-manylinux_2_18_x86_64.whl
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=http://mirrors.aliyun.com/pypi/packages/b0/b4/878fefaad5b2bcc6fcf8d474a25e3e3774bc5133e4b58adff4d0bca238bc/nvidia_nccl_cu13-2.28.9-py3-none-manylinux_2_18_x86_64.whl
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+
+12/16 01:59:27 [[1;32mNOTICE[0m] Download GID#9d14d881b7a5497b not complete: /root/autodl-tmp/prml-final/wheelhouse/nvidia_nccl_cu13-2.28.9-py3-none-manylinux_2_18_x86_64.whl
+
+12/16 01:59:27 [[1;31mERROR[0m] CUID#13 - Download aborted. URI=http://mirrors.aliyun.com/pypi/packages/ab/a8/cdf8b3e4c98132f965f88c2313a4b493266832ad47fb52f23d14d4f86bb5/triton-3.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Exception: [AbstractCommand.cc:351] errorCode=22 URI=http://mirrors.aliyun.com/pypi/packages/ab/a8/cdf8b3e4c98132f965f88c2313a4b493266832ad47fb52f23d14d4f86bb5/triton-3.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+  -> [HttpSkipResponseCommand.cc:239] errorCode=22 The response status is not successful. status=403
+
+12/16 01:59:27 [[1;32mNOTICE[0m] Download GID#0610280f7fa72543 not complete: /root/autodl-tmp/prml-final/wheelhouse/triton-3.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+
+Download Results:
+gid   |stat|avg speed  |path/URI
+======+====+===========+=======================================================
+f38202|ERR |       0B/s|/root/autodl-tmp/prml-final/wheelhouse/nvidia_cudnn_cu13-9.19.0.56-py3-none-manylinux_2_27_x86_64.whl
+9796b4|ERR |       0B/s|/root/autodl-tmp/prml-final/wheelhouse/vllm-0.24.0-cp38-abi3-manylinux_2_28_x86_64.whl
+7570cd|ERR |       0B/s|/root/autodl-tmp/prml-final/wheelhouse/torch-2.11.0-cp312-cp312-manylinux_2_28_x86_64.whl
+6188ad|ERR |       0B/s|/root/autodl-tmp/prml-final/wheelhouse/nvidia_cusparselt_cu13-0.8.0-py3-none-manylinux2014_x86_64.whl
+1fe102|ERR |       0B/s|/root/autodl-tmp/prml-final/wheelhouse/nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+9d14d8|ERR |       0B/s|/root/autodl-tmp/prml-final/wheelhouse/nvidia_nccl_cu13-2.28.9-py3-none-manylinux_2_18_x86_64.whl
+061028|ERR |       0B/s|/root/autodl-tmp/prml-final/wheelhouse/triton-3.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+
+Status Legend:
+(ERR):error occurred.
+
+aria2 will resume download if the transfer is restarted.
+If there are any errors, then see the log file. See '-l' option in help/man page for details.

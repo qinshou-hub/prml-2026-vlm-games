@@ -1,0 +1,387 @@
+STAGE_B_STARTED 2026-12-16T13:59:57+08:00
+EXCLUSIONS_READY 200 old states excluded
+STAGE_B_GENERATION_COMPLETE 2026-12-16T14:01:11+08:00
+STAGE_B_RAW_AUDIT_PASSED 9993
+  "effective_training_rows": 8884,
+  "raw_audits": {
+    "sokoban": {
+      "samples": 3993,
+      "overlap_rows": 0,
+      "overlap_ids": []
+    },
+    "maze": {
+      "samples": 6000,
+      "overlap_rows": 0,
+      "overlap_ids": []
+    }
+  }
+}
+STAGE_B_DATA_READY
+STAGE_B_TRAINING_STARTED 2026-12-16T14:07:23+08:00
+STAGE_B_EVALUATING=base 2026-12-16T15:52:28+08:00
+Evaluated 958 samples across 2 games
+Accuracy: 29.75% (285/958); macro game accuracy: 27.45%
+Artifacts: /root/autodl-tmp/prml-final/outputs/stage-b-eval/base/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/stage-b-eval/base
+STAGE_B_EVALUATING=first-direct 2026-12-16T16:04:38+08:00
+Evaluated 958 samples across 2 games
+Accuracy: 67.01% (642/958); macro game accuracy: 63.67%
+Artifacts: /root/autodl-tmp/prml-final/outputs/stage-b-eval/first-direct/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/stage-b-eval/first-direct
+STAGE_B_EVALUATING=raw-analysis 2026-12-16T16:06:37+08:00
+Evaluated 958 samples across 2 games
+Accuracy: 64.51% (618/958); macro game accuracy: 63.99%
+Artifacts: /root/autodl-tmp/prml-final/outputs/stage-b-eval/raw-analysis/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/stage-b-eval/raw-analysis
+STAGE_B_EVALUATING=clean-analysis 2026-12-16T16:32:54+08:00
+Evaluated 958 samples across 2 games
+Accuracy: 62.73% (601/958); macro game accuracy: 61.28%
+Artifacts: /root/autodl-tmp/prml-final/outputs/stage-b-eval/clean-analysis/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/stage-b-eval/clean-analysis
+STAGE_B_EVALUATING=stage-b-direct 2026-12-16T17:30:28+08:00
+Evaluated 958 samples across 2 games
+Accuracy: 74.11% (710/958); macro game accuracy: 72.32%
+Artifacts: /root/autodl-tmp/prml-final/outputs/stage-b-eval/stage-b-direct/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/stage-b-eval/stage-b-direct
+Evaluated 116 samples across 2 games
+Accuracy: 79.31% (92/116); macro game accuracy: 79.80%
+Artifacts: /root/autodl-tmp/prml-final/outputs/stage-b-eval/stage-b-regression116/evaluation
+Completed: /root/autodl-tmp/prml-final/outputs/stage-b-eval/stage-b-regression116
+[
+  {
+    "model": "base",
+    "dataset": "new_frozen_validation",
+    "n": 958,
+    "correct": 285,
+    "accuracy": 0.2974947807933194,
+    "macro_game_accuracy": 0.2744708994708995,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.9864300626304802,
+    "truncated": 10,
+    "mean_generated_tokens": 102.9,
+    "games": {
+      "sokoban": {
+        "n": 364,
+        "correct": 65,
+        "accuracy": 0.17857142857142858
+      },
+      "maze": {
+        "n": 594,
+        "correct": 220,
+        "accuracy": 0.37037037037037035
+      }
+    }
+  },
+  {
+    "model": "first-direct",
+    "dataset": "new_frozen_validation",
+    "n": 958,
+    "correct": 642,
+    "accuracy": 0.6701461377870563,
+    "macro_game_accuracy": 0.6366735116735116,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7,
+    "games": {
+      "sokoban": {
+        "n": 364,
+        "correct": 181,
+        "accuracy": 0.49725274725274726
+      },
+      "maze": {
+        "n": 594,
+        "correct": 461,
+        "accuracy": 0.7760942760942761
+      }
+    }
+  },
+  {
+    "model": "raw-analysis",
+    "dataset": "new_frozen_validation",
+    "n": 958,
+    "correct": 618,
+    "accuracy": 0.6450939457202505,
+    "macro_game_accuracy": 0.639874014874015,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.9780793319415448,
+    "truncated": 17,
+    "mean_generated_tokens": 294.4,
+    "games": {
+      "sokoban": {
+        "n": 364,
+        "correct": 225,
+        "accuracy": 0.6181318681318682
+      },
+      "maze": {
+        "n": 594,
+        "correct": 393,
+        "accuracy": 0.6616161616161617
+      }
+    }
+  },
+  {
+    "model": "clean-analysis",
+    "dataset": "new_frozen_validation",
+    "n": 958,
+    "correct": 601,
+    "accuracy": 0.627348643006263,
+    "macro_game_accuracy": 0.6127992377992378,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.8914405010438413,
+    "truncated": 101,
+    "mean_generated_tokens": 489.7,
+    "games": {
+      "sokoban": {
+        "n": 364,
+        "correct": 201,
+        "accuracy": 0.5521978021978022
+      },
+      "maze": {
+        "n": 594,
+        "correct": 400,
+        "accuracy": 0.6734006734006734
+      }
+    }
+  },
+  {
+    "model": "stage-b-direct",
+    "dataset": "new_frozen_validation",
+    "n": 958,
+    "correct": 710,
+    "accuracy": 0.7411273486430062,
+    "macro_game_accuracy": 0.7231657231657231,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7.1,
+    "games": {
+      "sokoban": {
+        "n": 364,
+        "correct": 236,
+        "accuracy": 0.6483516483516484
+      },
+      "maze": {
+        "n": 594,
+        "correct": 474,
+        "accuracy": 0.797979797979798
+      }
+    }
+  },
+  {
+    "model": "base",
+    "dataset": "original112",
+    "n": 112,
+    "correct": 29,
+    "accuracy": 0.25892857142857145,
+    "macro_game_accuracy": 0.24532085561497327,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.9910714285714286,
+    "truncated": 1,
+    "mean_generated_tokens": 77.0,
+    "games": {
+      "sokoban": {
+        "n": 44,
+        "correct": 8,
+        "accuracy": 0.18181818181818182
+      },
+      "maze": {
+        "n": 68,
+        "correct": 21,
+        "accuracy": 0.3088235294117647
+      }
+    }
+  },
+  {
+    "model": "base",
+    "dataset": "extra4",
+    "n": 4,
+    "correct": 0,
+    "accuracy": 0.0,
+    "macro_game_accuracy": 0.0,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 8,
+    "games": {
+      "maze": {
+        "n": 4,
+        "correct": 0,
+        "accuracy": 0.0
+      }
+    }
+  },
+  {
+    "model": "answer",
+    "dataset": "original112",
+    "n": 112,
+    "correct": 79,
+    "accuracy": 0.7053571428571429,
+    "macro_game_accuracy": 0.6851604278074866,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7,
+    "games": {
+      "sokoban": {
+        "n": 44,
+        "correct": 26,
+        "accuracy": 0.5909090909090909
+      },
+      "maze": {
+        "n": 68,
+        "correct": 53,
+        "accuracy": 0.7794117647058824
+      }
+    }
+  },
+  {
+    "model": "answer",
+    "dataset": "extra4",
+    "n": 4,
+    "correct": 2,
+    "accuracy": 0.5,
+    "macro_game_accuracy": 0.5,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7,
+    "games": {
+      "maze": {
+        "n": 4,
+        "correct": 2,
+        "accuracy": 0.5
+      }
+    }
+  },
+  {
+    "model": "analysis",
+    "dataset": "original112",
+    "n": 112,
+    "correct": 75,
+    "accuracy": 0.6696428571428571,
+    "macro_game_accuracy": 0.6637700534759359,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.9821428571428571,
+    "truncated": 1,
+    "mean_generated_tokens": 267.6,
+    "games": {
+      "sokoban": {
+        "n": 44,
+        "correct": 28,
+        "accuracy": 0.6363636363636364
+      },
+      "maze": {
+        "n": 68,
+        "correct": 47,
+        "accuracy": 0.6911764705882353
+      }
+    }
+  },
+  {
+    "model": "analysis",
+    "dataset": "extra4",
+    "n": 4,
+    "correct": 1,
+    "accuracy": 0.25,
+    "macro_game_accuracy": 0.25,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.75,
+    "truncated": 0,
+    "mean_generated_tokens": 2083.2,
+    "games": {
+      "maze": {
+        "n": 4,
+        "correct": 1,
+        "accuracy": 0.25
+      }
+    }
+  },
+  {
+    "model": "clean-analysis",
+    "dataset": "original112",
+    "n": 112,
+    "correct": 76,
+    "accuracy": 0.6785714285714286,
+    "macro_game_accuracy": 0.679144385026738,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.9017857142857143,
+    "truncated": 10,
+    "mean_generated_tokens": 428.0,
+    "games": {
+      "sokoban": {
+        "n": 44,
+        "correct": 30,
+        "accuracy": 0.6818181818181818
+      },
+      "maze": {
+        "n": 68,
+        "correct": 46,
+        "accuracy": 0.6764705882352942
+      }
+    }
+  },
+  {
+    "model": "clean-analysis",
+    "dataset": "extra4",
+    "n": 4,
+    "correct": 1,
+    "accuracy": 0.25,
+    "macro_game_accuracy": 0.25,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.25,
+    "truncated": 2,
+    "mean_generated_tokens": 2558.5,
+    "games": {
+      "maze": {
+        "n": 4,
+        "correct": 1,
+        "accuracy": 0.25
+      }
+    }
+  },
+  {
+    "model": "stage-b-direct",
+    "dataset": "original112",
+    "n": 112,
+    "correct": 89,
+    "accuracy": 0.7946428571428571,
+    "macro_game_accuracy": 0.7987967914438503,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7.0,
+    "games": {
+      "sokoban": {
+        "n": 44,
+        "correct": 36,
+        "accuracy": 0.8181818181818182
+      },
+      "maze": {
+        "n": 68,
+        "correct": 53,
+        "accuracy": 0.7794117647058824
+      }
+    }
+  },
+  {
+    "model": "stage-b-direct",
+    "dataset": "extra4",
+    "n": 4,
+    "correct": 3,
+    "accuracy": 0.75,
+    "macro_game_accuracy": 0.75,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7.5,
+    "games": {
+      "maze": {
+        "n": 4,
+        "correct": 3,
+        "accuracy": 0.75
+      }
+    }
+  }
+]
+STAGE_B_COMPLETE

@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "sokoban:train": 356,
+    "sokoban:validation": 44,
+    "maze:train": 528,
+    "maze:validation": 72
+  },
+  "unique_train_states": 176,
+  "unique_validation_states": 24,
+  "state_overlap": 0
+}

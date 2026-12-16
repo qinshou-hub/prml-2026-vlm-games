@@ -1,0 +1,63 @@
+{
+  "schema_version": 3,
+  "evaluation_rules_version": "2.1.0",
+  "generated_at": "2026-12-16T03:40:26.879602+00:00",
+  "git_revision": "362724de0e5f8cfc1c47a2546ab2c66521657e6e",
+  "evaluator": "/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/evaluation/scripts/evaluate_run.py",
+  "evaluator_sha256": "6fe38d2625c56cc515a537afc74e9a9e26b2fd4c7f0f55c0ab4de5ba6be9b4f5",
+  "answer_rules_sha256": "3d09c3c2786c6f33b5cf756d457ac5dfd42cdb3bc47e69924ad7f612d94541f8",
+  "answer_metadata_sha256": "730237e11410ca37d99e7604508c9c1c3f303ef1b9dec06a8a0104a9739dfa90",
+  "inputs": [
+    {
+      "path": "/root/autodl-tmp/prml-final/outputs/validation112/answer/games/maze.jsonl",
+      "sha256": "5b53d674a98ca7078e7a55ebf4ee3dd62b8ef4d653077d2b10f3c7053e554cb8",
+      "size_bytes": 182620,
+      "rows": 68
+    },
+    {
+      "path": "/root/autodl-tmp/prml-final/outputs/validation112/answer/games/sokoban.jsonl",
+      "sha256": "50aad2d876390e0d7af668b3bc6abd8920e81b27799cc6e59bf6cd1f869e5a26",
+      "size_bytes": 100782,
+      "rows": 44
+    }
+  ],
+  "run_manifests": [
+    {
+      "path": "/root/autodl-tmp/prml-final/outputs/validation112/answer/manifest.json",
+      "sha256": "db2de03f81eb6e3e93a780824b1b522e3a591402b3b18b967d4deeb4b7889e11",
+      "run_name": "answer",
+      "config_fingerprint": "35cb2c63740f0890",
+      "config": {
+        "model": "/root/autodl-tmp/prml-final/outputs/first-round/answer/merged-model",
+        "data_file": "/root/autodl-tmp/prml-final/data/validation112/games_data_test.json",
+        "prompt_style": "qwen-json",
+        "prompt_template_version": 3,
+        "prompt_suffix": "",
+        "enable_thinking": false,
+        "max_tokens": 4096,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "top_k": -1,
+        "presence_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "seed": 0,
+        "tensor_parallel_size": 1,
+        "data_parallel_size": 1,
+        "max_model_len": 8192,
+        "gpu_memory_utilization": 0.9,
+        "batch_size": 4,
+        "sample_per_game": null,
+        "sample_seed": 42,
+        "analyze_after_game": false,
+        "max_num_seqs": 4
+      }
+    }
+  ],
+  "expectations": {
+    "samples": 112,
+    "games": 2,
+    "samples_per_game": null
+  },
+  "record_layout": "per_game",
+  "allow_mixed_configs": false
+}

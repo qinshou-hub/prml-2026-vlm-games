@@ -1,0 +1,6 @@
+{
+  "requested_boards": 100,
+  "samples": 400,
+  "rejected_test_states": 0,
+  "exclusion_file": "/root/autodl-tmp/prml-final/course/FinalProject/topic2-vlm-games/test_data/excluded-states.txt"
+}

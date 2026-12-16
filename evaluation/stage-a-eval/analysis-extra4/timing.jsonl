@@ -1,0 +1,2 @@
+{"kind": "engine_load", "seconds": 38.53118725866079, "worker_id": 0, "created_at": "2026-12-16T05:37:39.632635+00:00"}
+{"kind": "generation", "game": "maze", "batch": 1, "rows": 4, "seconds": 45.0507959574461, "completion_tokens": 8333, "worker_id": 0, "created_at": "2026-12-16T05:38:24.694712+00:00"}

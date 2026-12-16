@@ -1,0 +1,47 @@
+{
+  "version": "prml-topic2-v1",
+  "test_manifest_sha256": "595c68603124a8ea0e22efd8c42922715683e8e86fdf074bc6f8cbf02dcb6746",
+  "games": [
+    "sokoban",
+    "maze"
+  ],
+  "expected_samples": 958,
+  "full_test": true,
+  "max_tokens": 4096,
+  "temperature": 0,
+  "model": "/root/autodl-tmp/prml-final/outputs/first-round/answer/merged-model",
+  "model_files": {
+    "args.before-chat-fix.json": "f4f201bef3fc087013938e8cfa9fb11561b7034d1dbbb40141dafba1710a7dc9",
+    "args.json": "7d5e678030625c948cffabb944c76de27a9d3e21c7802185a817576bc8625dd0",
+    "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+    "config.json": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+    "generation_config.json": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00002.safetensors": "c1a84c7a34a8695532fe404305bd35ba88fde5b49c0312eb6e5b79c342855507",
+    "model-00002-of-00002.safetensors": "cee2b75a0d18ef1764ab72b57f58ecb9d376a9b9a6dccf101efc1bbb310a24d1",
+    "model.safetensors.index.json": "001144b728f079140f58abfd262e629f6b87cbcbbb23cc31f20c2a69c84d56a6",
+    "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "adapter": null,
+  "adapter_files": null,
+  "checkpoint_model": false,
+  "limit": null,
+  "resources": {
+    "batch_size": 4,
+    "max_num_seqs": 4,
+    "max_model_len": 8192,
+    "gpu_memory_utilization": 0.9
+  },
+  "evaluator_files": {
+    "evaluation/answers.py": "3d09c3c2786c6f33b5cf756d457ac5dfd42cdb3bc47e69924ad7f612d94541f8",
+    "evaluation/identity.py": "f69f4582e8248875d1e57353a0258314137c7ff779224dbeebaacb776a61ca5f",
+    "evaluation/infer.py": "891cea008e6287d42c0d933cf2f2aa643577c363a52e1e12209c16e9f3e59703",
+    "evaluation/metadata.py": "730237e11410ca37d99e7604508c9c1c3f303ef1b9dec06a8a0104a9739dfa90",
+    "evaluation/scripts/analyze_outputs.py": "6f68d929a1ee0192c0820b640e667597ae7690b475717318e4746104a26a4954",
+    "evaluation/scripts/evaluate_run.py": "6fe38d2625c56cc515a537afc74e9a9e26b2fd4c7f0f55c0ab4de5ba6be9b4f5",
+    "evaluation/scripts/score_outputs.py": "2054f28ca3845717bc883e41a582be11d38f2a8747ef2431f1c4bb01ea2bb83c"
+  }
+}

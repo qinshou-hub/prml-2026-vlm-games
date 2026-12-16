@@ -1,0 +1,28 @@
+{
+  "answer_modes": {
+    "number_label": 44
+  },
+  "answer_mode_sources": {
+    "official_answer_with_options": 44
+  },
+  "label_schemes": {
+    "one_based_numeric": 44
+  },
+  "answer_forms": {
+    "standalone_json": 44
+  },
+  "match_rules": {
+    "exact": 30
+  },
+  "error_types": {
+    "wrong_answer": 14
+  },
+  "format_issues": {},
+  "finish_reasons": {
+    "stop": 44
+  },
+  "option_content": {
+    "uplifts": 1,
+    "ambiguous": 1
+  }
+}

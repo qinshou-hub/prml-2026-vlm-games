@@ -1,0 +1,35 @@
+[
+  {
+    "model": "base",
+    "samples": 112,
+    "correct": 29,
+    "accuracy": 0.25892857142857145,
+    "empty_answers": 0,
+    "empty_rate": 0.0,
+    "answer_extracted": 111,
+    "answer_extraction_rate": 0.9910714285714286,
+    "truncated": 1
+  },
+  {
+    "model": "answer",
+    "samples": 112,
+    "correct": 79,
+    "accuracy": 0.7053571428571429,
+    "empty_answers": 0,
+    "empty_rate": 0.0,
+    "answer_extracted": 112,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0
+  },
+  {
+    "model": "analysis",
+    "samples": 112,
+    "correct": 75,
+    "accuracy": 0.6696428571428571,
+    "empty_answers": 0,
+    "empty_rate": 0.0,
+    "answer_extracted": 110,
+    "answer_extraction_rate": 0.9821428571428571,
+    "truncated": 1
+  }
+]

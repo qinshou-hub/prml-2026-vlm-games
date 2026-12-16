@@ -1,0 +1,14 @@
+{
+  "train": {
+    "rows": 879,
+    "max_sequence_tokens": 970,
+    "mean_sequence_tokens": 543.2582480091013
+  },
+  "effective_training_rows": 876,
+  "validation": {
+    "rows": 112,
+    "max_sequence_tokens": 865,
+    "mean_sequence_tokens": 534.125
+  }
+}
+STAGE_A_DATA_READY

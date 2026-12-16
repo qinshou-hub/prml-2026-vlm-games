@@ -1,0 +1,36 @@
+{
+  "answer_modes": {
+    "free_form": 400,
+    "number_label": 100
+  },
+  "answer_mode_sources": {
+    "no_options": 400,
+    "official_answer_with_options": 100
+  },
+  "label_schemes": {
+    "None": 400,
+    "zero_based_numeric": 100
+  },
+  "answer_forms": {
+    "embedded_json": 496,
+    "standalone_json": 4
+  },
+  "match_rules": {
+    "exact": 50,
+    "integer_structure": 14,
+    "singleton_coordinate": 5
+  },
+  "error_types": {
+    "wrong_answer": 431
+  },
+  "format_issues": {
+    "embedded_json_only": 496
+  },
+  "finish_reasons": {
+    "stop": 500
+  },
+  "option_content": {
+    "uplifts": 0,
+    "ambiguous": 0
+  }
+}

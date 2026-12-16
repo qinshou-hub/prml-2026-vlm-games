@@ -1,0 +1,314 @@
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting ms-swift==4.5.3
+  Using cached http://mirrors.aliyun.com/pypi/packages/fe/a1/de3a2763448c3bacf3581b674248b4bccc01eb5032d6c209b8cade43db56/ms_swift-4.5.3-py3-none-any.whl (1.3 MB)
+Collecting transformers==5.16.1
+  Downloading http://mirrors.aliyun.com/pypi/packages/0d/4d/ee3728674c0bbc637bb4af88ccf0be697f92e4e90b55f5dc110c44d61b61/transformers-5.16.1-py3-none-any.whl (12.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.1/12.1 MB 140.8 kB/s eta 0:00:00
+Collecting peft==0.20.0
+  Downloading http://mirrors.aliyun.com/pypi/packages/28/79/13bcabb8048126422d5c4b880575d40886c726f354db88cfeed4325525bb/peft-0.20.0-py3-none-any.whl (775 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 775.8/775.8 kB 126.4 kB/s eta 0:00:00
+Collecting qwen-vl-utils==0.0.14
+  Downloading http://mirrors.aliyun.com/pypi/packages/c4/43/80f67e0336cb2fc725f8e06f7fe35c1d0fe946f4d2b8b2175e797e07349e/qwen_vl_utils-0.0.14-py3-none-any.whl (8.1 kB)
+Collecting Pillow==12.3.0
+  Downloading http://mirrors.aliyun.com/pypi/packages/84/21/a35af28dcc61f37ed850a2d64c65c701321dfbf25085e469d5559360cbbf/pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 152.5 kB/s eta 0:00:00
+Collecting accelerate (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/29/8e/d77aa769cf76472ede10e73e5c27ed22587ff12091fdd7408bc390f41af7/accelerate-1.16.0-py3-none-any.whl (389 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 389.4/389.4 kB 127.3 kB/s eta 0:00:00
+Collecting addict (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/6a/00/b08f23b7d7e1e14ce01419a467b583edbb93c6cdb8654e54a9cc579cd61f/addict-2.4.0-py3-none-any.whl (3.8 kB)
+Collecting aiohttp (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/da/e4/aa172eb534b7f02f1f8ff1c3213347eaf3cf218db91a727c6863c22f1035/aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 138.9 kB/s eta 0:00:00
+Collecting attrdict (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/ef/97/28fe7e68bc7adfce67d4339756e85e9fcf3c6fd7f0c0781695352b70472c/attrdict-2.0.1-py2.py3-none-any.whl (9.9 kB)
+Collecting binpacking (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/53/89/665702cce9192ef6db2dc469e4933acb3695cc20c69bbfbf00a5b18ed1f3/binpacking-2.0.1-py3-none-any.whl (28 kB)
+Requirement already satisfied: charset-normalizer in ./miniconda3/lib/python3.12/site-packages (from ms-swift==4.5.3) (2.0.4)
+Collecting cpm-kernels (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/af/84/1831ce6ffa87b8fd4d9673c3595d0fc4e6631c0691eb43f406d3bf89b951/cpm_kernels-1.0.11-py3-none-any.whl (416 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 416.6/416.6 kB 138.4 kB/s eta 0:00:00
+Collecting dacite (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/07/37/b65fe29f4dd0edb6c550916439bda4b351f1bda385740ebe29a4fcc1fead/dacite-1.9.3-py3-none-any.whl (16 kB)
+Collecting datasets<4.8.5,>=3.0 (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/b0/e5/247d094108e42ac26363ab8dc57f168840cf7c05774b40ffeb0d78868fcc/datasets-4.8.4-py3-none-any.whl (526 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 527.0/527.0 kB 158.5 kB/s eta 0:00:00
+Collecting einops (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/2a/09/f8d8f8f31e4483c10a906437b4ce31bdf3d6d417b73fe33f1a8b59e34228/einops-0.8.2-py3-none-any.whl (65 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.6/65.6 kB 86.0 kB/s eta 0:00:00
+Collecting fastapi (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/f9/3a/6a75da06cb28e7e59588d6b856e5456b08a7cebf0e6009a7283b52e8e04d/fastapi-0.168.1-py3-none-any.whl (164 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 164.3/164.3 kB 98.3 kB/s eta 0:00:00
+Collecting importlib-metadata (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/7f/61/0c0fae37eb561d8fddb788cbae0f227051628d70d67498a8a116c1f547d7/importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
+Collecting json-repair (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/6e/11/8cc9e39ff1c5766904ae793a054690831bab32ca314bc0da6fd325e92893/json_repair-0.64.10-py3-none-any.whl (55 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.8/55.8 kB 169.0 kB/s eta 0:00:00
+Requirement already satisfied: matplotlib in ./miniconda3/lib/python3.12/site-packages (from ms-swift==4.5.3) (3.10.5)
+Collecting modelscope>=1.23 (from ms-swift==4.5.3)
+  Using cached http://mirrors.aliyun.com/pypi/packages/bc/89/13e64797471146fa4060c0ece96a80eb0aedf81359a9b3eca18382f6046d/modelscope-1.40.3-py3-none-any.whl (6.1 MB)
+Collecting nltk (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/a2/04/e7816813e409ca874ba2fcc35455db0e4130b79eb277e1f9edd270ca3c69/nltk-3.10.4-py3-none-any.whl (1.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 155.9 kB/s eta 0:00:00
+Requirement already satisfied: numpy in ./miniconda3/lib/python3.12/site-packages (from ms-swift==4.5.3) (2.3.2)
+Collecting openai (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/1e/fc/5edac2d21a132f036a1147082bd341e9b7ed855f17d1079dc012123f5f14/openai-3.69.1-py3-none-any.whl (2.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.7/2.7 MB 150.0 kB/s eta 0:00:00
+Collecting oss2 (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/df/b5/f2cb1950dda46ac2284d6c950489fdacd0e743c2d79a347924d3cc44b86f/oss2-2.19.1.tar.gz (298 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 298.8/298.8 kB 136.5 kB/s eta 0:00:00
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting pandas (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/b3/23/bbcf4ce35c6d19c4b124a988bb7826ce524725468c714e2c25509809cecc/pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 152.1 kB/s eta 0:00:00
+Requirement already satisfied: PyYAML>=5.4 in ./miniconda3/lib/python3.12/site-packages (from ms-swift==4.5.3) (6.0.2)
+Requirement already satisfied: requests in ./miniconda3/lib/python3.12/site-packages (from ms-swift==4.5.3) (2.31.0)
+Collecting rouge (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/32/7c/650ae86f92460e9e8ef969cc5008b24798dcf56a9a8947d04c78f550b3f5/rouge-1.0.1-py3-none-any.whl (13 kB)
+Collecting safetensors (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/28/50/f203ff3a3ddfe19308efc83c5a3a29ed02bf786732ec35e68bf9162f3365/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 516.0/516.0 kB 144.4 kB/s eta 0:00:00
+Collecting scipy (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/df/64/ff35eb9e54894cf471ff4716abd3c81eb0a0626869217ce3e6ba4ccf17d7/scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 148.3 kB/s eta 0:00:00
+Collecting sentencepiece (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/51/72/42952e5b9f254aa2952c04360b38ed614ca4f5600ee2b0cf8e1c0f6661c5/sentencepiece-0.2.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (1.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 144.5 kB/s eta 0:00:00
+Collecting simplejson>=3.3.0 (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/c9/e4/da953f0f6202c0f080a6b3e3e906a8bb7eb885615eacff28b9877d5eddf5/simplejson-4.3.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (213 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 213.5/213.5 kB 132.5 kB/s eta 0:00:00
+Collecting sortedcontainers>=1.5.9 (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/32/46/9cb0e58b2deb7f82b84065f37f3bffeb12413f947f9388e4cac22c4621ce/sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+Requirement already satisfied: tensorboard in ./miniconda3/lib/python3.12/site-packages (from ms-swift==4.5.3) (2.20.0)
+Collecting tiktoken (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/51/11/9976ad86980a00cdef05e730a0127a2578a1bc6d11644d8d47246de2eb26/tiktoken-0.14.0-cp312-cp312-manylinux_2_28_x86_64.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 161.8 kB/s eta 0:00:00
+Requirement already satisfied: tqdm in ./miniconda3/lib/python3.12/site-packages (from ms-swift==4.5.3) (4.66.2)
+Collecting transformers-stream-generator (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/42/c2/65f13aec253100e1916e9bd7965fe17bde796ebabeb1265f45191ab4ddc0/transformers-stream-generator-0.0.5.tar.gz (13 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting trl<1.0,>=0.15 (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/c7/3b/33226ae50a36f718e1107ece0c91b016457bb4b956d1cb5bd7078c04de9c/trl-0.29.1-py3-none-any.whl (530 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 531.0/531.0 kB 189.0 kB/s eta 0:00:00
+Collecting uvicorn (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/52/10/be7ba43079ce8f0d73c4b33a084dcec26e8d99b1ca898158ccbf033e70fd/uvicorn-0.57.0-py3-none-any.whl (89 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.5/89.5 kB 280.8 kB/s eta 0:00:00
+Requirement already satisfied: zstandard in ./miniconda3/lib/python3.12/site-packages (from ms-swift==4.5.3) (0.22.0)
+Collecting huggingface-hub<2.0,>=1.5.0 (from transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/fc/16/963096d224b80909432dc16561a615fd33d2d13beef3ce4c63fa25e40867/huggingface_hub-1.33.0-py3-none-any.whl (846 kB)
+Requirement already satisfied: packaging>=20.0 in ./miniconda3/lib/python3.12/site-packages (from transformers==5.16.1) (23.2)
+Collecting regex>=2025.10.22 (from transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/aa/c3/b3577bec897034d69596968beffa047ac058c972709f2a8f4e0941293245/regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (824 kB)
+Collecting tokenizers<0.24.0,>=0.23.1 (from transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/3a/40/6706b82693715581457c6d5423eaa7faae576bb0526c5738a57085eb4449/tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.4 MB)
+Collecting typer (from transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/d9/43/a3e7ce867dc4fa852f4223ada99d29bc9ba5faf32496b63ec587cd10a0d7/typer-0.29.3-py3-none-any.whl (121 kB)
+Requirement already satisfied: psutil in ./miniconda3/lib/python3.12/site-packages (from peft==0.20.0) (7.0.0)
+Requirement already satisfied: torch>=1.13.0 in ./miniconda3/lib/python3.12/site-packages (from peft==0.20.0) (2.8.0+cu128)
+Collecting av (from qwen-vl-utils==0.0.14)
+  Downloading http://mirrors.aliyun.com/pypi/packages/ce/11/93c598ed5b6add25853444c65f0a7a74186d4f919d272ec20f27f28a9af4/av-19.1.0-cp312-abi3-manylinux_2_28_x86_64.whl (29.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 29.6/29.6 MB 218.9 kB/s eta 0:00:00
+Requirement already satisfied: filelock in ./miniconda3/lib/python3.12/site-packages (from datasets<4.8.5,>=3.0->ms-swift==4.5.3) (3.18.0)
+Collecting pyarrow>=21.0.0 (from datasets<4.8.5,>=3.0->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/d3/79/e2fc9b1317b7a21e7bcd57eb035cac3fe72f47af3efe2ec3b4dea9a08a04/pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl (55.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 2.6 MB/s eta 0:00:00
+Collecting dill<0.4.2,>=0.3.0 (from datasets<4.8.5,>=3.0->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl (120 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 120.0/120.0 kB 20.7 MB/s eta 0:00:00
+Collecting requests (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl (73 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 7.5 MB/s eta 0:00:00
+Requirement already satisfied: httpx<1.0.0 in ./miniconda3/lib/python3.12/site-packages (from datasets<4.8.5,>=3.0->ms-swift==4.5.3) (0.28.1)
+Collecting tqdm (from ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl (80 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.2/80.2 kB 33.1 MB/s eta 0:00:00
+Collecting xxhash (from datasets<4.8.5,>=3.0->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/c8/6e/fafa2dad5450701c525c27c05f2d93228af263679959bf4ed552840f1d04/xxhash-4.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (472 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 472.2/472.2 kB 3.4 MB/s eta 0:00:00
+Collecting multiprocess<0.70.20 (from datasets<4.8.5,>=3.0->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/71/70/38998b950a97ea279e6bd657575d22d1a2047256caf707d9a10fbce4f065/multiprocess-0.70.19-py312-none-any.whl (150 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 150.3/150.3 kB 7.0 MB/s eta 0:00:00
+Requirement already satisfied: fsspec<=2026.2.0,>=2023.1.0 in ./miniconda3/lib/python3.12/site-packages (from fsspec[http]<=2026.2.0,>=2023.1.0->datasets<4.8.5,>=3.0->ms-swift==4.5.3) (2025.7.0)
+Collecting click<9.0.0,>=8.4.2 (from huggingface-hub<2.0,>=1.5.0->transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl (126 kB)
+Collecting hf-xet<2.0.0,>=1.6.0 (from huggingface-hub<2.0,>=1.5.0->transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/5c/10/512cf2d89ed1c9bd559ad6d7c44ef79f956d0ef44cb3817977244c201332/hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+Requirement already satisfied: typing-extensions>=4.1.0 in ./miniconda3/lib/python3.12/site-packages (from huggingface-hub<2.0,>=1.5.0->transformers==5.16.1) (4.14.1)
+Collecting modelscope-hub>=0.7.0 (from modelscope>=1.23->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/f1/c2/588a4368241f1fbcd8ae3fc16f02b8602de22a76ca00953e651ff1250f95/modelscope_hub-0.7.3-py3-none-any.whl (315 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 315.4/315.4 kB 12.3 MB/s eta 0:00:00
+Requirement already satisfied: setuptools in ./miniconda3/lib/python3.12/site-packages (from modelscope>=1.23->ms-swift==4.5.3) (69.5.1)
+Requirement already satisfied: urllib3>=1.26 in ./miniconda3/lib/python3.12/site-packages (from modelscope>=1.23->ms-swift==4.5.3) (2.1.0)
+Requirement already satisfied: idna<4,>=2.5 in ./miniconda3/lib/python3.12/site-packages (from requests->ms-swift==4.5.3) (3.7)
+Requirement already satisfied: certifi>=2023.5.7 in ./miniconda3/lib/python3.12/site-packages (from requests->ms-swift==4.5.3) (2024.2.2)
+Requirement already satisfied: sympy>=1.13.3 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (1.14.0)
+Requirement already satisfied: networkx in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (3.5)
+Requirement already satisfied: jinja2 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (3.1.6)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (12.8.93)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (12.8.90)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (12.8.90)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (9.10.2.21)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (12.8.4.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (11.3.3.83)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (10.3.9.90)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (11.7.3.90)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (12.5.8.93)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (0.7.1)
+Requirement already satisfied: nvidia-nccl-cu12==2.27.3 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (2.27.3)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (12.8.90)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (12.8.93)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (1.13.1.3)
+Requirement already satisfied: triton==3.4.0 in ./miniconda3/lib/python3.12/site-packages (from torch>=1.13.0->peft==0.20.0) (3.4.0)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/fb/76/641ae371508676492379f16e2fa48f4e2c11741bd63c48be4b12a6b09cba/aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Requirement already satisfied: attrs>=17.3.0 in ./miniconda3/lib/python3.12/site-packages (from aiohttp->ms-swift==4.5.3) (25.3.0)
+Collecting frozenlist>=1.1.1 (from aiohttp->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/6a/bd/d91c5e39f490a49df14320f4e8c80161cfcce09f1e2cde1edd16a551abb3/frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (242 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 242.4/242.4 kB 10.9 MB/s eta 0:00:00
+Collecting multidict<8.0,>=4.5 (from aiohttp->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/43/50/6bd8600b4843f0a9d939e0cc0f4160f4c727bd6c69e4f7e294a1caa93db8/multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (516 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 516.8/516.8 kB 9.0 MB/s eta 0:00:00
+Collecting propcache>=0.2.0 (from aiohttp->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/85/9f/83a07b6ec0e043c050cfdd35fb0cf1b7897b91d554d6eea293740309afe7/propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (250 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 250.4/250.4 kB 19.4 MB/s eta 0:00:00
+Collecting yarl<2.0,>=1.25.1 (from aiohttp->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/bc/7b/ca212cbe170ac8b96e45317ecbcf9c3c3ecf0cdec98d5b088a9c4088929b/yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 117.0/117.0 kB 6.4 MB/s eta 0:00:00
+Requirement already satisfied: six in ./miniconda3/lib/python3.12/site-packages (from attrdict->ms-swift==4.5.3) (1.17.0)
+Collecting starlette>=1.6.0 (from fastapi->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/88/2e/947cfe02def9371c07cd5bf5b6b61c829e9aecb9904db02a66cfafbc1eec/starlette-1.10.0-py3-none-any.whl (80 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.6/80.6 kB 28.9 MB/s eta 0:00:00
+Requirement already satisfied: anyio>=4.1.0 in ./miniconda3/lib/python3.12/site-packages (from fastapi->ms-swift==4.5.3) (4.10.0)
+Collecting pydantic>=2.9.0 (from fastapi->ms-swift==4.5.3)
+  Using cached http://mirrors.aliyun.com/pypi/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl (494 kB)
+Collecting typing-inspection>=0.4.2 (from fastapi->ms-swift==4.5.3)
+  Using cached http://mirrors.aliyun.com/pypi/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi->ms-swift==4.5.3)
+  Using cached http://mirrors.aliyun.com/pypi/packages/5e/b1/9530d6bee606979d54501adcc767d958a38929827f11a524b0d93429d2ad/annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Collecting opentelemetry-api>=1.44.0 (from fastapi->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/f1/f0/20152aa78eaed1f3546b5ab5694084370244c562f930f74c4ad8a31170dd/opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.4/65.4 kB 25.2 MB/s eta 0:00:00
+Collecting zipp>=3.20 (from importlib-metadata->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/b8/44/7bd2007260da11cccca29ba2d4c345f1287aa663db38ee7cefeabf6386a5/zipp-4.1.2-py3-none-any.whl (10 kB)
+Collecting lazy-importer>=0.1 (from importlib-metadata->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/0a/28/7ded071d0975dcc6d5d106ffbf7b3ca420f7caa3b8a235fa604b6e37032a/lazy_importer-0.1.0-py3-none-any.whl (12 kB)
+Requirement already satisfied: contourpy>=1.0.1 in ./miniconda3/lib/python3.12/site-packages (from matplotlib->ms-swift==4.5.3) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in ./miniconda3/lib/python3.12/site-packages (from matplotlib->ms-swift==4.5.3) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in ./miniconda3/lib/python3.12/site-packages (from matplotlib->ms-swift==4.5.3) (4.59.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in ./miniconda3/lib/python3.12/site-packages (from matplotlib->ms-swift==4.5.3) (1.4.8)
+Requirement already satisfied: pyparsing>=2.3.1 in ./miniconda3/lib/python3.12/site-packages (from matplotlib->ms-swift==4.5.3) (3.2.3)
+Requirement already satisfied: python-dateutil>=2.7 in ./miniconda3/lib/python3.12/site-packages (from matplotlib->ms-swift==4.5.3) (2.9.0.post0)
+Requirement already satisfied: defusedxml in ./miniconda3/lib/python3.12/site-packages (from nltk->ms-swift==4.5.3) (0.7.1)
+Collecting joblib (from nltk->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl (306 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 306.1/306.1 kB 16.0 MB/s eta 0:00:00
+Collecting httpx2<3,>=2.12.0 (from openai->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl (99 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 99.4/99.4 kB 8.7 MB/s eta 0:00:00
+Collecting jiter<1,>=0.16.0 (from openai->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/8c/41/22f74631763c50a6ec76fec1e6a9557ffba181fe5048135520284a5746f3/jiter-0.19.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (338 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 338.1/338.1 kB 13.7 MB/s eta 0:00:00
+Requirement already satisfied: sniffio in ./miniconda3/lib/python3.12/site-packages (from openai->ms-swift==4.5.3) (1.3.1)
+Collecting crcmod>=1.7 (from oss2->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/6b/b0/e595ce2a2527e169c3bcd6c33d2473c1918e0b7f6826a043ca1245dd4e5b/crcmod-1.7.tar.gz (89 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.7/89.7 kB 5.2 MB/s eta 0:00:00
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting pycryptodome>=3.4.7 (from oss2->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/d0/03/2573163d7d9f89d573791672c5f2b7bd46cf39300e8f3e88599d4b8e2a7b/pycryptodome-4.8.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 3.0 MB/s eta 0:00:00
+Collecting aliyun-python-sdk-kms>=2.4.1 (from oss2->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/11/5c/0132193d7da2c735669a1ed103b142fd63c9455984d48c5a88a1a516efaa/aliyun_python_sdk_kms-2.16.5-py2.py3-none-any.whl (99 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 99.5/99.5 kB 8.4 MB/s eta 0:00:00
+Collecting aliyun-python-sdk-core>=2.13.12 (from oss2->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/ea/38/eb3be49159d6442e68189f21a2205a199b51ca46cf42a3f874e695ff0ba9/aliyun_python_sdk_core-2.16.1-py3-none-any.whl (521 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 521.3/521.3 kB 10.8 MB/s eta 0:00:00
+Requirement already satisfied: absl-py>=0.4 in ./miniconda3/lib/python3.12/site-packages (from tensorboard->ms-swift==4.5.3) (2.3.1)
+Requirement already satisfied: grpcio>=1.48.2 in ./miniconda3/lib/python3.12/site-packages (from tensorboard->ms-swift==4.5.3) (1.74.0)
+Requirement already satisfied: markdown>=2.6.8 in ./miniconda3/lib/python3.12/site-packages (from tensorboard->ms-swift==4.5.3) (3.8.2)
+Requirement already satisfied: protobuf!=4.24.0,>=3.19.6 in ./miniconda3/lib/python3.12/site-packages (from tensorboard->ms-swift==4.5.3) (6.31.1)
+Requirement already satisfied: tensorboard-data-server<0.8.0,>=0.7.0 in ./miniconda3/lib/python3.12/site-packages (from tensorboard->ms-swift==4.5.3) (0.7.2)
+Requirement already satisfied: werkzeug>=1.0.1 in ./miniconda3/lib/python3.12/site-packages (from tensorboard->ms-swift==4.5.3) (3.1.3)
+Collecting shellingham>=1.3.0 (from typer->transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/e0/f9/0595336914c5619e5f28a1fb793285925a8cd4b432c9da0a987836c7f822/shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Collecting rich>=13.8.0 (from typer->transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl (310 kB)
+Requirement already satisfied: h11>=0.8 in ./miniconda3/lib/python3.12/site-packages (from uvicorn->ms-swift==4.5.3) (0.16.0)
+Requirement already satisfied: cryptography>=3.0.0 in ./miniconda3/lib/python3.12/site-packages (from aliyun-python-sdk-core>=2.13.12->oss2->ms-swift==4.5.3) (42.0.5)
+Collecting jmespath<2.0.0,>=0.9.3 (from aliyun-python-sdk-core>=2.13.12->oss2->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/14/2f/967ba146e6d58cf6a652da73885f52fc68001525b4197effc174321d70b4/jmespath-1.1.0-py3-none-any.whl (20 kB)
+Requirement already satisfied: httpcore==1.* in ./miniconda3/lib/python3.12/site-packages (from httpx<1.0.0->datasets<4.8.5,>=3.0->ms-swift==4.5.3) (1.0.9)
+Collecting httpcore2==2.18.1 (from httpx2<3,>=2.12.0->openai->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl (87 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 87.3/87.3 kB 34.9 MB/s eta 0:00:00
+Collecting idna<4,>=2.5 (from requests->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl (70 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 70.7/70.7 kB 28.5 MB/s eta 0:00:00
+Collecting truststore>=0.10 (from httpx2<3,>=2.12.0->openai->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl (19 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi->ms-swift==4.5.3)
+  Using cached http://mirrors.aliyun.com/pypi/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi->ms-swift==4.5.3)
+  Using cached http://mirrors.aliyun.com/pypi/packages/be/5b/897bf2e3cc5f65dc01507d90323c13cab659c0432cc3c70b353e5be40f2f/pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+Collecting typing-extensions>=4.1.0 (from huggingface-hub<2.0,>=1.5.0->transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer->transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in ./miniconda3/lib/python3.12/site-packages (from rich>=13.8.0->typer->transformers==5.16.1) (2.19.2)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./miniconda3/lib/python3.12/site-packages (from sympy>=1.13.3->torch>=1.13.0->peft==0.20.0) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.1.1 in ./miniconda3/lib/python3.12/site-packages (from werkzeug>=1.0.1->tensorboard->ms-swift==4.5.3) (3.0.2)
+Collecting cloudpickle>=3.0 (from joblib->nltk->ms-swift==4.5.3)
+  Downloading http://mirrors.aliyun.com/pypi/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Requirement already satisfied: cffi>=1.12 in ./miniconda3/lib/python3.12/site-packages (from cryptography>=3.0.0->aliyun-python-sdk-core>=2.13.12->oss2->ms-swift==4.5.3) (1.16.0)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers==5.16.1)
+  Using cached http://mirrors.aliyun.com/pypi/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Requirement already satisfied: pycparser in ./miniconda3/lib/python3.12/site-packages (from cffi>=1.12->cryptography>=3.0.0->aliyun-python-sdk-core>=2.13.12->oss2->ms-swift==4.5.3) (2.21)
+Building wheels for collected packages: oss2, transformers-stream-generator, crcmod
+  Building wheel for oss2 (setup.py): started
+  Building wheel for oss2 (setup.py): finished with status 'done'
+  Created wheel for oss2: filename=oss2-2.19.1-py3-none-any.whl size=123940 sha256=71a08aece2849cb5ad20159ef96d01d62c042ffd7e216008f84503975012fb03
+  Stored in directory: /root/autodl-tmp/prml-final/.cache/pip/wheels/eb/73/61/b8edb96980208e37f59e04c233b476cb67476cf9d50c607940
+  Building wheel for transformers-stream-generator (setup.py): started
+  Building wheel for transformers-stream-generator (setup.py): finished with status 'done'
+  Created wheel for transformers-stream-generator: filename=transformers_stream_generator-0.0.5-py3-none-any.whl size=12425 sha256=6feb2f89a23ceefce1f08d747f70c9e1201ce40a90506cdf2118e9242a9ef004
+  Stored in directory: /root/autodl-tmp/prml-final/.cache/pip/wheels/8a/3c/40/8e07c0e388704295b1dd73dab16e1f441a5fa33efd05a195de
+  Building wheel for crcmod (setup.py): started
+  Building wheel for crcmod (setup.py): finished with status 'done'
+  Created wheel for crcmod: filename=crcmod-1.7-cp312-cp312-linux_x86_64.whl size=23521 sha256=af77c023f5f341f585e59ae56ea41c09543e9cbf1d67d58b30342629cbcd6960
+  Stored in directory: /root/autodl-tmp/prml-final/.cache/pip/wheels/dd/af/9b/ad4a807fa77f44e8231eb1182646a64351aa4be35d5ca1f4c4
+Successfully built oss2 transformers-stream-generator crcmod
+Installing collected packages: sortedcontainers, crcmod, cpm-kernels, addict, zipp, xxhash, typing-extensions, truststore, tqdm, simplejson, shellingham, sentencepiece, scipy, safetensors, rouge, regex, pycryptodome, pyarrow, propcache, Pillow, multidict, mdurl, lazy-importer, json-repair, jmespath, jiter, idna, hf-xet, frozenlist, einops, dill, dacite, cloudpickle, click, binpacking, av, attrdict, annotated-types, annotated-doc, aiohappyeyeballs, yarl, uvicorn, typing-inspection, requests, pydantic-core, pandas, opentelemetry-api, multiprocess, markdown-it-py, joblib, importlib-metadata, httpcore2, aiosignal, tiktoken, starlette, rich, qwen-vl-utils, pydantic, nltk, modelscope-hub, httpx2, aliyun-python-sdk-core, aiohttp, typer, openai, modelscope, huggingface-hub, fastapi, aliyun-python-sdk-kms, tokenizers, oss2, datasets, accelerate, transformers, trl, transformers-stream-generator, peft, ms-swift
+  Attempting uninstall: typing-extensions
+    Found existing installation: typing_extensions 4.14.1
+    Not uninstalling typing-extensions at /root/miniconda3/lib/python3.12/site-packages, outside environment /root/autodl-tmp/prml-final/train-env
+    Can't uninstall 'typing_extensions'. No files were found to uninstall.
+  Attempting uninstall: truststore
+    Found existing installation: truststore 0.8.0
+    Not uninstalling truststore at /root/miniconda3/lib/python3.12/site-packages, outside environment /root/autodl-tmp/prml-final/train-env
+    Can't uninstall 'truststore'. No files were found to uninstall.
+  Attempting uninstall: tqdm
+    Found existing installation: tqdm 4.66.2
+    Not uninstalling tqdm at /root/miniconda3/lib/python3.12/site-packages, outside environment /root/autodl-tmp/prml-final/train-env
+    Can't uninstall 'tqdm'. No files were found to uninstall.
+  Attempting uninstall: Pillow
+    Found existing installation: pillow 11.3.0
+    Not uninstalling pillow at /root/miniconda3/lib/python3.12/site-packages, outside environment /root/autodl-tmp/prml-final/train-env
+    Can't uninstall 'pillow'. No files were found to uninstall.
+  Attempting uninstall: idna
+    Found existing installation: idna 3.7
+    Not uninstalling idna at /root/miniconda3/lib/python3.12/site-packages, outside environment /root/autodl-tmp/prml-final/train-env
+    Can't uninstall 'idna'. No files were found to uninstall.
+  Attempting uninstall: requests
+    Found existing installation: requests 2.31.0
+    Not uninstalling requests at /root/miniconda3/lib/python3.12/site-packages, outside environment /root/autodl-tmp/prml-final/train-env
+    Can't uninstall 'requests'. No files were found to uninstall.
+Successfully installed Pillow-12.3.0 accelerate-1.16.0 addict-2.4.0 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 aliyun-python-sdk-core-2.16.1 aliyun-python-sdk-kms-2.16.5 annotated-doc-0.0.7 annotated-types-0.8.0 attrdict-2.0.1 av-19.1.0 binpacking-2.0.1 click-8.5.1 cloudpickle-3.1.3 cpm-kernels-1.0.11 crcmod-1.7 dacite-1.9.3 datasets-4.8.4 dill-0.4.1 einops-0.8.2 fastapi-0.168.1 frozenlist-1.8.0 hf-xet-1.8.2 httpcore2-2.18.1 httpx2-2.18.1 huggingface-hub-1.33.0 idna-3.22 importlib-metadata-10.2.0 jiter-0.19.0 jmespath-1.1.0 joblib-1.6.0 json-repair-0.64.10 lazy-importer-0.1.0 markdown-it-py-4.3.0 mdurl-0.1.2 modelscope-1.40.3 modelscope-hub-0.7.3 ms-swift-4.5.3 multidict-7.2.1 multiprocess-0.70.19 nltk-3.10.4 openai-3.69.1 opentelemetry-api-1.46.1 oss2-2.19.1 pandas-3.1.2 peft-0.20.0 propcache-0.5.4 pyarrow-26.0.1 pycryptodome-4.8.0 pydantic-2.14.4 pydantic-core-2.50.5 qwen-vl-utils-0.0.14 regex-2026.12.10 requests-2.34.2 rich-15.0.0 rouge-1.0.1 safetensors-0.8.0 scipy-1.18.1 sentencepiece-0.2.3 shellingham-1.5.4 simplejson-4.3.0 sortedcontainers-2.4.0 starlette-1.10.0 tiktoken-0.14.0 tokenizers-0.23.3 tqdm-4.70.1 transformers-5.16.1 transformers-stream-generator-0.0.5 trl-0.29.1 truststore-0.10.5 typer-0.29.3 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.57.0 xxhash-4.1.0 yarl-1.25.1 zipp-4.1.2
+
+[notice] A new release of pip is available: 24.0 -> 26.3.1
+[notice] To update, run: /root/autodl-tmp/prml-final/train-env/bin/python -m pip install --upgrade pip
+TRAIN_ENV_OK 2.8.0+cu128 5.16.1 0.20.0 True
+TRAIN_ENV_COMPLETE 2026-12-16T02:07:57+08:00

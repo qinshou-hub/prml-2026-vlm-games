@@ -1,0 +1,32 @@
+{
+  "answer_modes": {
+    "free_form": 2,
+    "letter_label": 2
+  },
+  "answer_mode_sources": {
+    "no_options": 2,
+    "official_answer_with_options": 2
+  },
+  "label_schemes": {
+    "None": 2,
+    "alphabetic": 2
+  },
+  "answer_forms": {
+    "embedded_json": 1,
+    "standalone_json": 3
+  },
+  "match_rules": {},
+  "error_types": {
+    "wrong_answer": 4
+  },
+  "format_issues": {
+    "embedded_json_only": 1
+  },
+  "finish_reasons": {
+    "stop": 4
+  },
+  "option_content": {
+    "uplifts": 0,
+    "ambiguous": 0
+  }
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "model": "base",
+    "group": "sokoban",
+    "n": 503,
+    "correct": 100,
+    "accuracy": 0.1988071570576541,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.9383697813121272,
+    "truncated": 29,
+    "mean_generated_tokens": 362.0
+  },
+  {
+    "model": "base",
+    "group": "maze",
+    "n": 504,
+    "correct": 176,
+    "accuracy": 0.3492063492063492,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7.0
+  },
+  {
+    "model": "base",
+    "group": "snake",
+    "n": 500,
+    "correct": 69,
+    "accuracy": 0.138,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 12.1
+  },
+  {
+    "model": "base",
+    "group": "domain_in_1007",
+    "n": 1007,
+    "correct": 276,
+    "accuracy": 0.2740814299900695,
+    "macro_game_accuracy": 0.2740067531320016
+  },
+  {
+    "model": "first-direct",
+    "group": "sokoban",
+    "n": 503,
+    "correct": 256,
+    "accuracy": 0.5089463220675944,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7
+  },
+  {
+    "model": "first-direct",
+    "group": "maze",
+    "n": 504,
+    "correct": 392,
+    "accuracy": 0.7777777777777778,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7
+  },
+  {
+    "model": "first-direct",
+    "group": "snake",
+    "n": 500,
+    "correct": 82,
+    "accuracy": 0.164,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 8.0
+  },
+  {
+    "model": "first-direct",
+    "group": "domain_in_1007",
+    "n": 1007,
+    "correct": 648,
+    "accuracy": 0.6434955312810328,
+    "macro_game_accuracy": 0.6433620499226861
+  },
+  {
+    "model": "stage-b",
+    "group": "sokoban",
+    "n": 503,
+    "correct": 330,
+    "accuracy": 0.6560636182902585,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7
+  },
+  {
+    "model": "stage-b",
+    "group": "maze",
+    "n": 504,
+    "correct": 392,
+    "accuracy": 0.7777777777777778,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 7.1
+  },
+  {
+    "model": "stage-b",
+    "group": "snake",
+    "n": 500,
+    "correct": 77,
+    "accuracy": 0.154,
+    "empty_rate": 0.0,
+    "answer_extraction_rate": 0.998,
+    "truncated": 0,
+    "mean_generated_tokens": 7.8
+  },
+  {
+    "model": "stage-b",
+    "group": "domain_in_1007",
+    "n": 1007,
+    "correct": 722,
+    "accuracy": 0.7169811320754716,
+    "macro_game_accuracy": 0.7169206980340181
+  }
+]

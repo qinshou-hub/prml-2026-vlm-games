@@ -1,0 +1,39 @@
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:  64%|██████▎   | 525/824 [00:00<00:00, 5248.33it/s]Loading weights: 100%|██████████| 824/824 [00:00<00:00, 5270.24it/s]
+trainable params: 14,966,784 || all params: 3,769,589,760 || trainable%: 0.3970
+VALIDATION_LOSS_BEFORE 1.1450014397797994
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+{"step": 1, "train_loss": 0.7939841002225876, "grad_norm": 0.5758108496665955, "elapsed_seconds": 3.232846260070801}
+{"step": 2, "train_loss": 1.3903502374887466, "grad_norm": 1.206915259361267, "elapsed_seconds": 5.8873701095581055}
+{"step": 3, "train_loss": 0.4555947929620743, "grad_norm": 0.24481838941574097, "elapsed_seconds": 9.149126291275024}
+{"step": 4, "train_loss": 1.0644899010658264, "grad_norm": 0.8820031881332397, "elapsed_seconds": 12.024215698242188}
+{"step": 5, "train_loss": 0.7923658564686775, "grad_norm": 0.637451708316803, "elapsed_seconds": 15.154272556304932}
+{"step": 6, "train_loss": 0.8214388787746429, "grad_norm": 0.714371919631958, "elapsed_seconds": 17.788962364196777}
+{"step": 7, "train_loss": 1.2840749323368073, "grad_norm": 1.0579007863998413, "elapsed_seconds": 21.059438705444336}
+{"step": 8, "train_loss": 0.9964897483587265, "grad_norm": 0.9292735457420349, "elapsed_seconds": 23.893086671829224}
+{"step": 9, "train_loss": 0.8493383228778839, "grad_norm": 0.7262880206108093, "elapsed_seconds": 27.049513816833496}
+{"step": 10, "train_loss": 0.9631320089101791, "grad_norm": 0.7426979541778564, "elapsed_seconds": 29.551457405090332}
+{
+  "purpose": "domain-only pipeline validation, not final test score",
+  "seed": 2026,
+  "optimizer_steps": 10,
+  "gradient_accumulation": 4,
+  "training_examples_used": 40,
+  "skipped_overlength_examples": 0,
+  "validation_examples": 8,
+  "validation_loss_before": 1.1450014397797994,
+  "validation_loss_after": 0.7636932053708083,
+  "training_seconds": 29.994077682495117,
+  "seconds_per_optimizer_step": 2.9994077682495117,
+  "peak_gpu_allocated_gib": 10.717392921447754,
+  "peak_gpu_reserved_gib": 16.779296875,
+  "probe_parameter": "base_model.model.model.language_model.layers.0.self_attn.q_proj.lora_B.default.weight",
+  "maximum_parameter_change": 0.0009862718870863318,
+  "total_seconds": 38.74704098701477,
+  "torch": "2.11.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "max_pixels": 262144,
+  "max_sequence_length": 2048,
+  "lora_rank": 8
+}
+Writing model shards:   0%|          | 0/2 [00:00<?, ?it/s]Writing model shards:  50%|█████     | 1/2 [00:04<00:04,  4.92s/it]Writing model shards: 100%|██████████| 2/2 [00:09<00:00,  4.63s/it]Writing model shards: 100%|██████████| 2/2 [00:09<00:00,  4.67s/it]
+PILOT_TRAINING_COMPLETE

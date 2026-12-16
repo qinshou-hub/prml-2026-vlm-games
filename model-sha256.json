@@ -1,0 +1,14 @@
+{
+  "model/config.json": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+  "model/generation_config.json": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9",
+  "model/model-00001-of-00002.safetensors": "f29e7588850972d1ca1ea68fe9590e92031af078c93bf2d183010d33b827ff13",
+  "model/model-00002-of-00002.safetensors": "c37fdea37a8f9c136ed0d9eb1e7ba5ee0eb63f0283606f53803b8e59943de595",
+  "model/model.safetensors.index.json": "001144b728f079140f58abfd262e629f6b87cbcbbb23cc31f20c2a69c84d56a6",
+  "model/tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+  "model/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "model/args.json": "7d5e678030625c948cffabb944c76de27a9d3e21c7802185a817576bc8625dd0",
+  "model/preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+  "model/chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+  "model/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+  "model/merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+}
