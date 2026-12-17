@@ -11,7 +11,7 @@ Qwen2.5-VL-3B-Instruct在Sokoban、Maze上的监督微调与Snake域外泛化分
 - `论文写作交接材料.docx`：详细中文交接材料，供论文作者参考。
 - `README_提交与复现.md`、`prepare_reproduction.py`：复现说明与路径迁移工具。
 
-本仓库不含课程论文report.pdf，小组需另行完成。
+课程论文已由组员提供，见 [report.pdf](report.pdf)。
 
 ## 最终模型
 
